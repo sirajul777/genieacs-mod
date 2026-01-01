@@ -16,7 +16,7 @@ RUN apt-get update && apt-get install -y \
 
 # Install Node.js 20.x and MongoDB Tools
 # We use a single layer to ensure environment variables are respected
-RUN curl -fsSL deb.nodesource.com | bash - && \
+RUN curl -fsSL https://deb.nodesource.com/setup_20.x | bash - && \
     apt-get install -y nodejs && \
     curl -fsSL pgp.mongodb.com | gpg --dearmor -o /usr/share/keyrings/mongodb-server-7.0.gpg && \
     echo "deb [ arch=amd64,arm64 signed-by=/usr/share/keyrings/mongodb-server-7.0.gpg ] repo.mongodb.org jammy/mongodb-org/7.0 multiverse" | tee /etc/apt/sources.list.d/mongodb-org-7.0.list && \

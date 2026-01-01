@@ -5,7 +5,7 @@ FROM ubuntu:22.04
 CMD tail -f /dev/null
 
 # Setel variabel lingkungan default
-ENV GENIEACS_UI_JWT_SECRET=secret
+# ENV GENIEACS_UI_JWT_SECRET=secret
 
 # Layer Build Pertama: Tambahkan user dan direktori dasar
 RUN useradd --system --no-create-home --user-group genieacs || true && \

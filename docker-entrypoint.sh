@@ -96,6 +96,7 @@ genieacs-cwmp &
 genieacs-nbi &
 genieacs-fs &
 genieacs-ui &
+ip route add 10.0.0.0/24 via 192.168.1.1 dev eth1
 
 # Di dalam docker-entrypoint.sh Anda
 if [ -d "/usr/lib/node_modules/genieacs/db" ]; then

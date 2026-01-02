@@ -9,11 +9,7 @@ ARG DEBIAN_FRONTEND=noninteractive
 # Install basic tools first
 RUN apt-get update && apt-get install -y \
     gnupg \
-    curl \
-    lsb-release \
-    iputils-ping \
-    iproute2 \
-    net-tools 
+    curl 
 
 # Install Node.js 20.x and MongoDB Tools
 # We use a single layer to ensure environment variables are respected

@@ -11,8 +11,7 @@ RUN apt-get update && apt-get install -y \
     lsb-release \
     iputils-ping \
     iproute2 \
-    net-tools \
-    && rm -rf /var/lib/apt/lists/*
+    net-tools 
 
 # Install Node.js 20.x and MongoDB Tools
 # We use a single layer to ensure environment variables are respected

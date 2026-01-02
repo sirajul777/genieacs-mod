@@ -2,18 +2,19 @@ version: '3.8'
 
 services:
   # Layanan Database MongoDB
-  mongo:
-    image: mongo:4.4
-    container_name: genieacs_mongo
-    restart: always
-    volumes:
-      - ./db:/usr/lib/node_modules/genieacs/db 
-    networks:
-      - genieacs_network
-    expose:
-      - "27017"
-    # Menonaktifkan sistemctl yang menyebabkan error di docker
-    command: mongod --bind_ip_all
+  # mongo:
+  #   image: mongo:4.4
+  #   container_name: genieacs_mongo
+  #   restart: always
+  #   volumes:
+  #     - mongo-data:/data/db # Tempat menyimpan data database aktif
+  #     - ./db:/backup_data:ro # Folder backup dari host (Read-Only)
+  #   networks:
+  #     - genieacs_network
+  #   expose:
+  #     - "27017"
+  #   # Menonaktifkan sistemctl yang menyebabkan error di docker
+  #   command: mongod --bind_ip_all
 
   # # Layanan Database Redis
   # redis:
@@ -27,13 +28,13 @@ services:
   genieacs:
     image: genieacs-mod:latest # Ganti dengan nama image yang sudah Anda buat
     container_name: genieacs_siwarnet
-    networks:
-      - genieacs_network
+    # networks:
+    #   - genieacs_network
     restart: always
-    environment:
-      # Menghubungkan GenieACS ke kontainer database
-      GENIEACS_MONGO_URL: mongodb://mongo:27017/genieacs
-      GENIEACS_MONGODB_CONNECTION_URL: mongodb://mongo/genieacs?authSource=admin
+    # environment:
+      # # Menghubungkan GenieACS ke kontainer database
+      # GENIEACS_MONGO_URL: mongodb://mongo:27017/genieacs
+      # GENIEACS_MONGODB_CONNECTION_URL: mongodb://mongo/genieacs?authSource=admin
       # GENIEACS_REDIS_URL: redis://redis:6379/
       # Variabel lingkungan lain dari script install.sh Anda bisa ditambahkan di sini
     ports:
@@ -42,12 +43,14 @@ services:
       - "1547:7547" # CWMP (Untuk koneksi MikroTik)
       - "1557:7557" # NBI
       - "1567:7567" # FS
-    depends_on:
-      - mongo
+    volumes:
+      # Data database disimpan di folder lokal agar tidak hilang saat kontainer dihapus
+      - ./data/mongodb:/var/lib/mongodb
+      - ./data/logs:/var/log/genieacs
 
-volumes:
-  mongo-data:
-  # redis-data:
+# volumes:
+#   mongo-data:
+#   # redis-data:
 
-networks:
-    genieacs_network:
+# networks:
+#     genieacs_network:

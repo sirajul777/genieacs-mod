@@ -89,6 +89,7 @@ EOF
 
 cp -r /var/frontend/* /usr/lib/node_modules/genieacs/
 
+mongod --fork --logpath /var/log/genieacs/mongodb.log --dbpath /var/lib/mongodb --bind_ip_all
 
 # Gunakan 'exec' untuk memastikan sinyal shutdown Docker ditangani dengan benar
 # Jalankan semua service sebagai user 'genieacs' menggunakan sudo -u
@@ -96,13 +97,13 @@ genieacs-cwmp &
 genieacs-nbi &
 genieacs-fs &
 genieacs-ui &
-ip route add 10.0.0.0/24 via 192.168.1.1 dev eth1
+# ip route add 10.0.0.0/24 via 192.168.1.1 dev eth1
 
 # Di dalam docker-entrypoint.sh Anda
 if [ -d "/usr/lib/node_modules/genieacs/db" ]; then
     echo "Melakukan restore database..."
     # Pastikan host 'genieacs_mongo' sesuai dengan nama service di docker-compose
-    mongorestore --host genieacs_mongo --db genieacs --drop /usr/lib/node_modules/genieacs/db || echo "Restore gagal, lanjut..."
+    mongorestore --host localhost --db genieacs --drop /usr/lib/node_modules/genieacs/db || echo "Restore gagal, lanjut..."
 fi
 
 # Menjaga entrypoint tetap hidup agar container tidak keluar

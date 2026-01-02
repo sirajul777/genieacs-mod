@@ -1,4 +1,4 @@
-FROM ubuntu:22.04
+FROM ubuntu:20.04
 
 # Prevent interactive prompts during build
 # ENV DEBIAN_FRONTEND=noninteractive

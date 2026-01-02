@@ -17,7 +17,8 @@ RUN apt-get update && apt-get install -y \
 # We use a single layer to ensure environment variables are respected
 RUN curl -fsSL https://deb.nodesource.com/setup_20.x | bash - && \
     apt-get install -y nodejs && \
-    curl -fsSL pgp.mongodb.com | gpg --dearmor -o /usr/share/keyrings/mongodb-server-7.0.gpg && \
+    curl -fsSL https://www.mongodb.org/static/pgp/server-4.4.asc | apt-key add - && \
+    apt-key list && \
     echo "deb [ arch=amd64,arm64 signed-by=/usr/share/keyrings/mongodb-server-7.0.gpg ] repo.mongodb.org jammy/mongodb-org/7.0 multiverse" | tee /etc/apt/sources.list.d/mongodb-org-7.0.list && \
     apt-get update && \
     apt-get install -y mongodb-org-shell mongodb-org-tools && \

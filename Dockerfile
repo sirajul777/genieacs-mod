@@ -1,8 +1,8 @@
 FROM ubuntu:22.04
 
 # Prevent interactive prompts during build
-ENV DEBIAN_FRONTEND=noninteractive
-ENV GENIEACS_UI_JWT_SECRET=secret
+# ENV DEBIAN_FRONTEND=noninteractive
+# ENV GENIEACS_UI_JWT_SECRET=secret
 
 # Install basic tools first
 RUN apt-get update && apt-get install -y \

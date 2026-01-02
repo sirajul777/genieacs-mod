@@ -7,13 +7,11 @@ ARG DEBIAN_FRONTEND=noninteractive
 # ENV GENIEACS_UI_JWT_SECRET=secret
 
 # Install basic tools first
-RUN apt-get update && apt-get install -y \
-    gnupg \
-    curl 
 
 # Install Node.js 20.x and MongoDB Tools
 # We use a single layer to ensure environment variables are respected
-RUN curl -fsSL https://deb.nodesource.com/setup_20.x | bash - && \
+RUN apt-get update && apt-get install -y gnupg curl && \
+    curl -fsSL https://deb.nodesource.com/setup_20.x | bash - && \
     apt-get install -y nodejs && \
     node -v && \
     # curl -fsSL https://www.mongodb.org/static/pgp/server-4.4.asc | apt-key add - && \

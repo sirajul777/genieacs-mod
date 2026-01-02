@@ -1,8 +1,7 @@
-FROM ubuntu:20.04
+FROM ubuntu:22.04
 
 # Prevent interactive prompts during build
 ARG DEBIAN_FRONTEND=noninteractive
-ENV TZ=Etc/UTC
 
 
 # ENV GENIEACS_UI_JWT_SECRET=secret

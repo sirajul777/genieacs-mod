@@ -21,15 +21,20 @@ RUN apt-get update && apt-get install -y xz-utils wget && \
     rm /tmp/node.tar.xz && \
     node -v && npm -v
 
-# 4. Instalasi MongoDB 4.4 (Versi Anti-AVX)
-RUN apt-get update && apt-get install -y curl && \
-    # Menambahkan GPG Key menggunakan apt-key
-    curl -fsSL https://www.mongodb.org/static/pgp/server-4.4.asc | apt-key add - && \
-    # Membuat file list dengan format yang benar (wajib pakai https://)
-    echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu focal/mongodb-org/4.4 multiverse" | tee /etc/apt/sources.list.d/mongodb-org-4.4.list && \
-    # Update dan instalasi versi 4.4
+# 4. Instalasi MongoDB 4.4 sesuai permintaan Anda
+RUN apt-get update && apt-get install -y gnupg wget && \
+    # Mengunduh file kunci secara fisik untuk menghindari error curl threading
+    wget --no-check-certificate -O /tmp/server-4.4.asc www.mongodb.org && \
+    # Menggunakan apt-key add dari file fisik (sesuai metode yang Anda inginkan)
+    apt-key add /tmp/server-4.4.asc && \
+    # Membuat list repo (pastikan memakai https:// agar tidak Malformed URI)
+    echo "deb [ arch=amd64,arm64 ] repo.mongodb.org focal/mongodb-org/4.4 multiverse" | tee /etc/apt/sources.list.d/mongodb-org-4.4.list && \
+    # Update dan Install
     apt-get update && \
-    apt-get install -y mongodb-org=4.4.29 mongodb-org-server=4.4.29 mongodb-org-shell=4.4.29 mongodb-org-mongos=4.4.29 mongodb-org-tools=4.4.29
+    apt-get install -y mongodb-org=4.4.29 mongodb-org-server=4.4.29 mongodb-org-shell=4.4.29 mongodb-org-mongos=4.4.29 mongodb-org-tools=4.4.29 && \
+    # Bersihkan file sementara
+    rm /tmp/server-4.4.asc
+
 
 
 

@@ -32,9 +32,9 @@ services:
       # GENIEACS_REDIS_CONNECTION_URL: redis://redis:6379/
     ports:
       - "3001:3000" # Web UI
-      - "7547:7547" # CWMP (Disarankan tetap 7547 agar Mikrotik mudah mengenali)
-      - "7557:7557" # NBI
-      - "7567:7567" # FS
+      - "1547:7547" # CWMP (Disarankan tetap 7547 agar Mikrotik mudah mengenali)
+      - "1557:7557" # NBI
+      - "1567:7567" # FS
     volumes:
       - ./data/logs:/var/log/genieacs
 

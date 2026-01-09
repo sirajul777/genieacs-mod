@@ -97,7 +97,7 @@ chown -R genieacs:genieacs /var/lib/mongodb /var/log/genieacs
 
 # Jalankan mongod sebagai user genieacs
 # Kita gunakan --fork agar script bisa lanjut menjalankan GenieACS
-sudo -u genieacs mongod --logpath /var/log/genieacs/mongodb.log --dbpath /var/lib/mongodb --bind_ip_all 
+mongod --logpath /var/log/genieacs/mongodb.log --dbpath /var/lib/mongodb --bind_ip_all 
 
 
 # 4. Tunggu MongoDB siap sebelum lanjut
@@ -109,10 +109,10 @@ done
 
 # Gunakan 'exec' untuk memastikan sinyal shutdown Docker ditangani dengan benar
 # Jalankan semua service sebagai user 'genieacs' menggunakan sudo -u
-# genieacs-cwmp &
-# genieacs-nbi &
-# genieacs-fs &
-# genieacs-ui &
+genieacs-cwmp &
+genieacs-nbi &
+genieacs-fs &
+genieacs-ui &
 # ip route add 10.0.0.0/24 via 192.168.1.1 dev eth1
 
 # Di dalam docker-entrypoint.sh Anda
@@ -123,9 +123,9 @@ if [ -d "/usr/lib/node_modules/genieacs/db" ]; then
 fi
 
 # 6. Jalankan GenieACS Services di Background
-sudo -u genieacs genieacs-cwmp &
-sudo -u genieacs genieacs-nbi &
-sudo -u genieacs genieacs-fs &
+# sudo -u genieacs genieacs-cwmp &
+# sudo -u genieacs genieacs-nbi &
+# sudo -u genieacs genieacs-fs &
 # Menjaga entrypoint tetap hidup agar container tidak keluar
 wait -n
 

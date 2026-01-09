@@ -11,12 +11,17 @@ RUN apt-get update && apt-get install -y gnupg wget lsb-release sudo
 RUN useradd --system --no-create-home --user-group genieacs || true
 
 # 3. Instalasi Node.js 20.x menggunakan wget (lebih stabil dari curl di sistem lama)
-# 3. Instalasi Node.js 20.18.1 Secara Manual (URL Absolut)
+# 3. Instalasi Node.js 20.18.1 Secara Manual dengan URL Direct
 RUN apt-get update && apt-get install -y xz-utils wget && \
-    wget --no-check-certificate nodejs.org && \
-    tar -xJf node-v20.18.1-linux-x64.tar.xz -C /usr/local --strip-components=1 && \
-    rm node-v20.18.1-linux-x64.tar.xz && \
+    # Mengunduh langsung ke file tujuan agar tidak menjadi index.html
+    wget --no-check-certificate -O nodejs.tar.xz nodejs.org && \
+    # Ekstraksi
+    tar -xJf nodejs.tar.xz -C /usr/local --strip-components=1 && \
+    # Bersihkan file sampah
+    rm nodejs.tar.xz && \
+    # Verifikasi (Harus muncul versi v20.x dan npm)
     node -v && npm -v
+
 
 
 # 4. Instalasi MongoDB 7.0 (Simpan file GPG dulu baru dearmor)

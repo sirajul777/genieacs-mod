@@ -22,18 +22,20 @@ RUN apt-get update && apt-get install -y xz-utils wget && \
     node -v && npm -v
 
 # 4. Instalasi MongoDB 4.4 (Metode Direct Key untuk menghindari GPG Agent error)
-RUN apt-get update && apt-get install -y gnupg wget && \
-    # 1. Unduh kunci dari URL Anda
-    wget --no-check-certificate -O /tmp/mongo.asc https://www.mongodb.org/static/pgp/server-4.4.asc && \
-    # 2. Konversi kunci ke format biner gpg dan simpan langsung ke folder trusted
-    gpg --dearmor < /tmp/mongo.asc > /etc/apt/trusted.gpg.d/mongodb-4.4.gpg && \
-    # 3. Buat source list sesuai URL Anda
-    echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu focal/mongodb-org/4.4 multiverse" | tee /etc/apt/sources.list.d/mongodb-org-4.4.list && \
-    # 4. Update dan install
-    apt-get update && \
-    apt-get install -y mongodb-org && \
-    # Bersihkan file sementara
-    rm /tmp/mongo.asc
+# RUN apt-get update && apt-get install -y gnupg wget && \
+#     # 1. Unduh kunci dari URL Anda
+#     wget --no-check-certificate -O /tmp/mongo.asc https://www.mongodb.org/static/pgp/server-4.4.asc && \
+#     # 2. Konversi kunci ke format biner gpg dan simpan langsung ke folder trusted
+#     gpg --dearmor < /tmp/mongo.asc > /etc/apt/trusted.gpg.d/mongodb-4.4.gpg && \
+#     # 3. Buat source list sesuai URL Anda
+#     echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu focal/mongodb-org/4.4 multiverse" | tee /etc/apt/sources.list.d/mongodb-org-4.4.list && \
+#     # 4. Update dan install
+#     apt-get update && \
+#     apt-get install -y mongodb-org && \
+#     # systemctl start mongod.service && \ 
+#     # systemctl start mongod && \
+#     # Bersihkan file sementara
+#     rm /tmp/mongo.asc
 
 
 
@@ -62,5 +64,5 @@ COPY --chown=genieacs:genieacs genieacs-backup/genieacs /usr/lib/node_modules/ge
 COPY docker-entrypoint.sh /usr/local/bin/
 RUN chmod +x /usr/local/bin/docker-entrypoint.sh
 
-EXPOSE 3000 7547 7557 7567
 ENTRYPOINT ["/usr/local/bin/docker-entrypoint.sh"]
+EXPOSE 3000 7547 7557 7567

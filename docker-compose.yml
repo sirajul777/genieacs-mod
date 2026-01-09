@@ -2,19 +2,19 @@ version: '3.8'
 
 services:
   # Layanan Database MongoDB
-  # mongo:
-  #   image: mongo:4.4
-  #   container_name: genieacs_mongo
-  #   restart: always
-  #   volumes:
-  #     - mongo-data:/data/db # Tempat menyimpan data database aktif
-  #     - ./db:/backup_data:ro # Folder backup dari host (Read-Only)
-  #   networks:
-  #     - genieacs_network
-  #   expose:
-  #     - "27017"
-  #   # Menonaktifkan sistemctl yang menyebabkan error di docker
-  #   command: mongod --bind_ip_all
+  mongo:
+    image: mongo:4.4
+    container_name: genieacs_mongo
+    restart: always
+    volumes:
+      - mongo-data:/data/db # Tempat menyimpan data database aktif
+      - ./db:/backup_data:ro # Folder backup dari host (Read-Only)
+    networks:
+      - genieacs_network
+    expose:
+      - "27017"
+    # Menonaktifkan sistemctl yang menyebabkan error di docker
+    command: mongod --bind_ip_all
 
   # # Layanan Database Redis
   # redis:
@@ -31,10 +31,10 @@ services:
     # networks:
     #   - genieacs_network
     restart: always
-    # environment:
+    environment:
       # # Menghubungkan GenieACS ke kontainer database
       # GENIEACS_MONGO_URL: mongodb://mongo:27017/genieacs
-      # GENIEACS_MONGODB_CONNECTION_URL: mongodb://mongo/genieacs?authSource=admin
+      GENIEACS_MONGODB_CONNECTION_URL: mongodb://mongo/genieacs?authSource=admin
       # GENIEACS_REDIS_URL: redis://redis:6379/
       # Variabel lingkungan lain dari script install.sh Anda bisa ditambahkan di sini
     ports:

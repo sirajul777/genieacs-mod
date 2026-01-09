@@ -89,22 +89,22 @@ EOF
 
 cp -r /var/frontend/* /usr/lib/node_modules/genieacs/
 
-# Hapus lock file secara paksa
-rm -f /var/lib/mongodb/mongod.lock
+# # Hapus lock file secara paksa
+# rm -f /var/lib/mongodb/mongod.lock
 
-# Ambil alih kepemilikan folder di dalam container
-chown -R genieacs:genieacs /var/lib/mongodb /var/log/genieacs
+# # Ambil alih kepemilikan folder di dalam container
+# chown -R genieacs:genieacs /var/lib/mongodb /var/log/genieacs
 
-# Jalankan mongod sebagai user genieacs
-# Kita gunakan --fork agar script bisa lanjut menjalankan GenieACS
-mongod --logpath /var/log/genieacs/mongodb.log --dbpath /var/lib/mongodb --bind_ip_all 
+# # Jalankan mongod sebagai user genieacs
+# # Kita gunakan --fork agar script bisa lanjut menjalankan GenieACS
+# mongod --logpath /var/log/genieacs/mongodb.log --dbpath /var/lib/mongodb --bind_ip_all 
 
 
-# 4. Tunggu MongoDB siap sebelum lanjut
-echo "Waiting for MongoDB to start..."
-until mongo --eval "db.adminCommand('ping')" --quiet; do
-  sleep 2
-done
+# # 4. Tunggu MongoDB siap sebelum lanjut
+# echo "Waiting for MongoDB to start..."
+# until mongo --eval "db.adminCommand('ping')" --quiet; do
+#   sleep 2
+# done
 # mongod --fork --logpath /var/log/genieacs/mongodb.log --dbpath /var/lib/mongodb --bind_ip_all
 
 # Gunakan 'exec' untuk memastikan sinyal shutdown Docker ditangani dengan benar
@@ -119,7 +119,7 @@ genieacs-ui &
 if [ -d "/usr/lib/node_modules/genieacs/db" ]; then
     echo "Melakukan restore database..."
     # Pastikan host 'genieacs_mongo' sesuai dengan nama service di docker-compose
-    mongorestore --db genieacs --drop /usr/lib/node_modules/genieacs/db || echo "Restore gagal, lanjut..."
+    mongorestore --host genieacs_mongo --db genieacs --drop /usr/lib/node_modules/genieacs/db || echo "Restore gagal, lanjut..."
 fi
 
 # 6. Jalankan GenieACS Services di Background

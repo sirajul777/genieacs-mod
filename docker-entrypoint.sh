@@ -13,8 +13,8 @@ EOF
     chown genieacs:genieacs /opt/genieacs/genieacs.env
     chown genieacs:genieacs /opt/genieacs -R
     chmod 600 /opt/genieacs/genieacs.env
-    mkdir -p /var/log/genieacs
-    chown genieacs:genieacs /var/log/genieacs
+    mkdir -p /var/log/genieacs /var/lib/mongodb
+    chown genieacs:genieacs /var/log/genieacs /var/lib/mongodb
     # create systemd unit files
 ## CWMP
     cat << EOF > /etc/systemd/system/genieacs-cwmp.service
@@ -88,31 +88,37 @@ EOF
 EOF
 
 cp -r /var/frontend/* /usr/lib/node_modules/genieacs/
-# Pastikan folder data dimiliki genieacs
-chown -R genieacs:genieacs /var/lib/mongodb
-# Hapus lock file jika ada sisa crash sebelumnya
+
+## 3. Jalankan MongoDB (Wajib pakai --fork agar script lanjut ke bawah)
 rm -f /var/lib/mongodb/mongod.lock
+sudo -u genieacs mongod --dbpath /var/lib/mongodb --bind_ip_all --fork --logpath /var/log/genieacs/mongodb.log
 
-# Jalankan mongod sebagai user genieacs
-sudo -u genieacs mongod --dbpath /var/lib/mongodb --bind_ip_all --logpath /var/log/genieacs/mongodb.log
-
+# 4. Tunggu MongoDB siap sebelum lanjut
+echo "Waiting for MongoDB to start..."
+until mongo --eval "db.adminCommand('ping')" --quiet; do
+  sleep 2
+done
 # mongod --fork --logpath /var/log/genieacs/mongodb.log --dbpath /var/lib/mongodb --bind_ip_all
 
 # Gunakan 'exec' untuk memastikan sinyal shutdown Docker ditangani dengan benar
 # Jalankan semua service sebagai user 'genieacs' menggunakan sudo -u
-genieacs-cwmp &
-genieacs-nbi &
-genieacs-fs &
-genieacs-ui &
+# genieacs-cwmp &
+# genieacs-nbi &
+# genieacs-fs &
+# genieacs-ui &
 # ip route add 10.0.0.0/24 via 192.168.1.1 dev eth1
 
 # Di dalam docker-entrypoint.sh Anda
 if [ -d "/usr/lib/node_modules/genieacs/db" ]; then
     echo "Melakukan restore database..."
     # Pastikan host 'genieacs_mongo' sesuai dengan nama service di docker-compose
-    mongorestore --host localhost --db genieacs --drop /usr/lib/node_modules/genieacs/db || echo "Restore gagal, lanjut..."
+    mongorestore --db genieacs --drop /usr/lib/node_modules/genieacs/db || echo "Restore gagal, lanjut..."
 fi
 
+# 6. Jalankan GenieACS Services di Background
+sudo -u genieacs genieacs-cwmp &
+sudo -u genieacs genieacs-nbi &
+sudo -u genieacs genieacs-fs &
 # Menjaga entrypoint tetap hidup agar container tidak keluar
 wait -n
 

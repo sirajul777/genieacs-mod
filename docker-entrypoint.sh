@@ -91,7 +91,7 @@ cp -r /var/frontend/* /usr/lib/node_modules/genieacs/
 
 ## 3. Jalankan MongoDB (Wajib pakai --fork agar script lanjut ke bawah)
 rm -f /var/lib/mongodb/mongod.lock
-sudo -u genieacs mongod --dbpath /var/lib/mongodb --bind_ip_all --fork --logpath /var/log/genieacs/mongodb.log
+sudo -u genieacs mongod --dbpath /var/lib/mongodb --bind_ip_all --logpath /var/log/genieacs/mongodb.log
 
 # 4. Tunggu MongoDB siap sebelum lanjut
 echo "Waiting for MongoDB to start..."

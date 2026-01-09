@@ -7,35 +7,45 @@ services:
     container_name: genieacs_mongo
     restart: always
     volumes:
-      - mongo_db:/data/db
-      - mongo_config:/data/configdb
+      - data_db:/data/db
+      - data_configdb:/data/configdb # Folder backup dari host (Read-Only)
     networks:
       - genieacs_network
-    # Port 27017 diekspos ke host sebagai 27018 (opsional)
     ports:
       - "27018:27017"
+    # Menonaktifkan sistemctl yang menyebabkan error di docker
     command: mongod --bind_ip_all
 
-  # Layanan Aplikasi GenieACS
+  # # Layanan Database Redis
+  # redis:
+  #   image: redis:6.2
+  #   container_name: genieacs_redis
+  #   restart: always
+  #   volumes:
+  #     - redis-data:/data
+
+  # Layanan Aplikasi GenieACS (menggunakan image kustom Anda)
   genieacs:
-    image: genieacs-mod:latest
+    image: genieacs-mod:latest # Ganti dengan nama image yang sudah Anda buat
     container_name: genieacs_siwarnet
+    # networks:
+    #   - genieacs_network
     restart: always
-    depends_on:
-      - mongo
-    networks:
-      - genieacs_network
     environment:
-      # Menggunakan nama service 'mongo' sebagai hostname
-      GENIEACS_MONGODB_CONNECTION_URL: mongodb://mongo:27017/genieacs
-      # Jika image Anda membutuhkan Redis, aktifkan service redis dan variabel ini
-      # GENIEACS_REDIS_CONNECTION_URL: redis://redis:6379/
+      # # Menghubungkan GenieACS ke kontainer database
+      # GENIEACS_MONGO_URL: mongodb://mongo:27017/genieacs
+      GENIEACS_MONGODB_CONNECTION_URL: mongodb://mongo/genieacs?authSource=admin
+      # GENIEACS_REDIS_URL: redis://redis:6379/
+      # Variabel lingkungan lain dari script install.sh Anda bisa ditambahkan di sini
     ports:
+      # Format: "HOST_PORT:CONTAINER_PORT"
       - "3001:3000" # Web UI
-      - "1547:7547" # CWMP (Disarankan tetap 7547 agar Mikrotik mudah mengenali)
+      - "1547:7547" # CWMP (Untuk koneksi MikroTik)
       - "1557:7557" # NBI
       - "1567:7567" # FS
     volumes:
+      # Data database disimpan di folder lokal agar tidak hilang saat kontainer dihapus
+      - ./data/mongodb:/var/lib/mongodb
       - ./data/logs:/var/log/genieacs
 
 networks:

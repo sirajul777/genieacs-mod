@@ -11,10 +11,10 @@ GENIEACS_EXT_DIR=/opt/genieacs/ext
 GENIEACS_UI_JWT_SECRET=secret
 EOF
     chown genieacs:genieacs /opt/genieacs/genieacs.env
-    chown genieacs. /opt/genieacs -R
+    chown genieacs:genieacs /opt/genieacs -R
     chmod 600 /opt/genieacs/genieacs.env
     mkdir -p /var/log/genieacs
-    chown genieacs. /var/log/genieacs
+    chown genieacs:genieacs /var/log/genieacs
     # create systemd unit files
 ## CWMP
     cat << EOF > /etc/systemd/system/genieacs-cwmp.service

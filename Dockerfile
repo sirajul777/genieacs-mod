@@ -21,21 +21,20 @@ RUN apt-get update && apt-get install -y xz-utils wget && \
     rm /tmp/node.tar.xz && \
     node -v && npm -v
 
-# 4. Instalasi MongoDB 4.4 menggunakan metode wget (Sesuai URL Anda)
+# 4. Instalasi MongoDB 4.4 (Metode Direct Key untuk menghindari GPG Agent error)
 RUN apt-get update && apt-get install -y gnupg wget && \
-    # Mengunduh file dari URL Anda secara fisik untuk menghindari error threading
-    wget --no-check-certificate -O /tmp/server-4.4.asc https://www.mongodb.org/static/pgp/server-4.4.asc && \
-    # Menambahkan kunci menggunakan apt-key add (Metode yang Anda minta)
-    apt-key add /tmp/server-4.4.asc && \
-    # Menampilkan list key
-    apt-key list && \
-    # Membuat list repo dengan URL presisi dari Anda
+    # 1. Unduh kunci dari URL Anda
+    wget --no-check-certificate -O /tmp/mongo.asc https://www.mongodb.org/static/pgp/server-4.4.asc && \
+    # 2. Konversi kunci ke format biner gpg dan simpan langsung ke folder trusted
+    gpg --dearmor < /tmp/mongo.asc > /etc/apt/trusted.gpg.d/mongodb-4.4.gpg && \
+    # 3. Buat source list sesuai URL Anda
     echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu focal/mongodb-org/4.4 multiverse" | tee /etc/apt/sources.list.d/mongodb-org-4.4.list && \
-    # Update dan Install
+    # 4. Update dan install
     apt-get update && \
     apt-get install -y mongodb-org && \
     # Bersihkan file sementara
-    rm /tmp/server-4.4.asc
+    rm /tmp/mongo.asc
+
 
 
 

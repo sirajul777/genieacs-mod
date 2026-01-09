@@ -6,6 +6,7 @@ services:
     image: mongo:4.4
     container_name: genieacs_mongo
     restart: always
+    user: root
     volumes:
       - mongo_db:/data/db
       - mongo_config:/data/configdb # Folder backup dari host (Read-Only)

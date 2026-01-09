@@ -11,17 +11,16 @@ RUN apt-get update && apt-get install -y gnupg wget lsb-release sudo
 RUN useradd --system --no-create-home --user-group genieacs || true
 
 # 3. Instalasi Node.js 20.x menggunakan wget (lebih stabil dari curl di sistem lama)
-# 3. Instalasi Node.js 20.18.1 - Cara Terakhir (Paling Kompatibel)
+# 3. Instalasi Node.js v20.19.6 Manual
 RUN apt-get update && apt-get install -y xz-utils wget && \
-    # Gunakan mirror cadangan dan matikan semua pengecekan SSL
-    wget --no-check-certificate --protocol-directories -O /tmp/node.tar.xz "unofficial-builds.nodejs.org" && \
-    # Ekstraksi manual
+    # Menggunakan tanda kutip ganda agar URL tidak dipotong shell
+    wget --no-check-certificate -O /tmp/node.tar.xz "https://nodejs.org/dist/v20.19.6/node-v20.19.6-linux-x64.tar.xz" && \
+    # Pastikan file yang terunduh adalah biner (minimal 20MB), bukan HTML
+    [ $(stat -c%s /tmp/node.tar.xz) -gt 20000000 ] || (echo "File korup atau terpotong!" && exit 1) && \
     tar -xJf /tmp/node.tar.xz -C /usr/local --strip-components=1 && \
     rm /tmp/node.tar.xz && \
-    # Paksa link biner agar terbaca sistem
-    ln -sf /usr/local/bin/node /usr/bin/node && \
-    ln -sf /usr/local/bin/npm /usr/bin/npm && \
     node -v && npm -v
+
 
 
 

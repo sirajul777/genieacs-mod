@@ -12,7 +12,8 @@ RUN useradd --system --no-create-home --user-group genieacs || true
 
 # 3. Instalasi Node.js 20.x menggunakan wget (lebih stabil dari curl di sistem lama)
 RUN wget --quiet -O - https://deb.nodesource.com/setup_20.x | bash - && \
-    apt-get install -y nodejs
+    apt-get install -y nodejs && \
+    node -v && npm -v
 
 # 4. Instalasi MongoDB 7.0 (Simpan file GPG dulu baru dearmor)
 RUN wget -qO - https://pgp.mongodb.com/server-7.0.asc > /tmp/mongodb.asc && \

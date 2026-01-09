@@ -97,7 +97,7 @@ chown -R genieacs:genieacs /var/lib/mongodb /var/log/genieacs
 
 # Jalankan mongod sebagai user genieacs
 # Kita gunakan --fork agar script bisa lanjut menjalankan GenieACS
-sudo -u genieacs mongod --dbpath /var/lib/mongodb --bind_ip_all --logpath /var/log/genieacs/mongodb.log
+sudo -u genieacs mongod --logpath /var/log/genieacs/mongodb.log --dbpath /var/lib/mongodb --bind_ip_all 
 
 
 # 4. Tunggu MongoDB siap sebelum lanjut

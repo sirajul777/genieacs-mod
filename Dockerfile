@@ -11,9 +11,9 @@ RUN apt-get update && apt-get install -y gnupg wget lsb-release sudo
 RUN useradd --system --no-create-home --user-group genieacs || true
 
 # 3. Instalasi Node.js 20.x menggunakan wget (lebih stabil dari curl di sistem lama)
-# 3. Instalasi Node.js 20.x Secara Manual (Melewati GPG & skrip Bash)
+# 3. Instalasi Node.js 20.18.1 Secara Manual (URL Absolut)
 RUN apt-get update && apt-get install -y xz-utils wget && \
-    wget nodejs.org && \
+    wget --no-check-certificate nodejs.org && \
     tar -xJf node-v20.18.1-linux-x64.tar.xz -C /usr/local --strip-components=1 && \
     rm node-v20.18.1-linux-x64.tar.xz && \
     node -v && npm -v

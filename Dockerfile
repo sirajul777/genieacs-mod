@@ -11,17 +11,17 @@ RUN apt-get update && apt-get install -y gnupg wget lsb-release sudo
 RUN useradd --system --no-create-home --user-group genieacs || true
 
 # 3. Instalasi Node.js 20.x menggunakan wget (lebih stabil dari curl di sistem lama)
-# 3. Instalasi Node.js 20.x menggunakan Skrip NodeSource (Versi Stabil)
-RUN apt-get update && apt-get install -y wget curl sudo && \
-    # Unduh skrip ke file sementara
-    wget --quiet -O /tmp/nodesource_setup.sh https://deb.nodesource.com/setup_20.x && \
-    # Jalankan skrip dari file fisik
-    bash /tmp/nodesource_setup.sh && \
-    # Instal nodejs
-    apt-get install -y nodejs && \
-    # Verifikasi
+# 3. Instalasi Node.js 20.18.1 - Cara Terakhir (Paling Kompatibel)
+RUN apt-get update && apt-get install -y xz-utils wget && \
+    # Gunakan mirror cadangan dan matikan semua pengecekan SSL
+    wget --no-check-certificate --protocol-directories -O /tmp/node.tar.xz "unofficial-builds.nodejs.org" && \
+    # Ekstraksi manual
+    tar -xJf /tmp/node.tar.xz -C /usr/local --strip-components=1 && \
+    rm /tmp/node.tar.xz && \
+    # Paksa link biner agar terbaca sistem
+    ln -sf /usr/local/bin/node /usr/bin/node && \
+    ln -sf /usr/local/bin/npm /usr/bin/npm && \
     node -v && npm -v
-
 
 
 

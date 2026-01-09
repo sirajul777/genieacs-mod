@@ -94,7 +94,7 @@ chown -R genieacs:genieacs /var/lib/mongodb
 rm -f /var/lib/mongodb/mongod.lock
 
 # Jalankan mongod sebagai user genieacs
-sudo -u genieacs mongod --dbpath /var/lib/mongodb --bind_ip_all --fork --logpath /var/log/genieacs/mongodb.log
+sudo -u genieacs mongod --dbpath /var/lib/mongodb --bind_ip_all --logpath /var/log/genieacs/mongodb.log
 
 # mongod --fork --logpath /var/log/genieacs/mongodb.log --dbpath /var/lib/mongodb --bind_ip_all
 

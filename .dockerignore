@@ -1,0 +1,6 @@
+# Tambahkan ini di file .dockerignore
+data/
+mongodb/
+**/*.lock
+node_modules/
+.git

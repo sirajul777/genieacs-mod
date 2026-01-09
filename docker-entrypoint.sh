@@ -88,8 +88,15 @@ EOF
 EOF
 
 cp -r /var/frontend/* /usr/lib/node_modules/genieacs/
+# Pastikan folder data dimiliki genieacs
+chown -R genieacs:genieacs /var/lib/mongodb
+# Hapus lock file jika ada sisa crash sebelumnya
+rm -f /var/lib/mongodb/mongod.lock
 
-mongod --fork --logpath /var/log/genieacs/mongodb.log --dbpath /var/lib/mongodb --bind_ip_all
+# Jalankan mongod sebagai user genieacs
+sudo -u genieacs mongod --dbpath /var/lib/mongodb --bind_ip_all --fork --logpath /var/log/genieacs/mongodb.log
+
+# mongod --fork --logpath /var/log/genieacs/mongodb.log --dbpath /var/lib/mongodb --bind_ip_all
 
 # Gunakan 'exec' untuk memastikan sinyal shutdown Docker ditangani dengan benar
 # Jalankan semua service sebagai user 'genieacs' menggunakan sudo -u

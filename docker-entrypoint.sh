@@ -94,7 +94,7 @@ cp -r /var/frontend/* /usr/lib/node_modules/genieacs/
 rm -rf /var/lib/mongodb/mongod.lock
 rm -rf /var/lib/mongodb/journal/WiredTigerLog.*
 chown -R genieacs:genieacs /var/lib/mongodb /var/log/genieacs
-sudo -u genieacs mongod --dbpath /var/lib/mongodb --bind_ip_all --logpath /var/log/genieacs/mongodb.log
+sudo -u genieacs mongod --dbpath /var/lib/mongodb --bind_ip_all 
 
 # 4. Tunggu MongoDB siap sebelum lanjut
 echo "Waiting for MongoDB to start..."

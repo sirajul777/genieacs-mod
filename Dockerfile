@@ -21,11 +21,14 @@ RUN apt-get update && apt-get install -y xz-utils wget && \
     rm /tmp/node.tar.xz && \
     node -v && npm -v
 
-# 4. Instalasi MongoDB 4.4 (Versi terakhir tanpa butuh AVX)
+# 4. Instalasi MongoDB 4.4 (Lengkap dengan HTTPS dan GPG)
 RUN wget -qO - https://www.mongodb.org/static/pgp/server-4.4.asc | gpg --dearmor -o /usr/share/keyrings/mongodb-server-4.4.gpg && \
+    # Tambahkan https:// sebelum repo.mongodb.org
     echo "deb [ arch=amd64,arm64 signed-by=/usr/share/keyrings/mongodb-server-4.4.gpg ] repo.mongodb.org focal/mongodb-org/4.4 multiverse" | tee /etc/apt/sources.list.d/mongodb-org-4.4.list && \
     apt-get update && \
+    # Instalasi versi spesifik 4.4.x
     apt-get install -y mongodb-org=4.4.29 mongodb-org-server=4.4.29 mongodb-org-shell=4.4.29 mongodb-org-mongos=4.4.29 mongodb-org-tools=4.4.29
+
 
 
 

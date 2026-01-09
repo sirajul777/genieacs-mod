@@ -21,15 +21,20 @@ RUN apt-get update && apt-get install -y xz-utils wget && \
     rm /tmp/node.tar.xz && \
     node -v && npm -v
 
-
-
-
-# 4. Instalasi MongoDB 7.0 (Simpan file GPG dulu baru dearmor)
-RUN wget -qO - https://pgp.mongodb.com/server-7.0.asc > /tmp/mongodb.asc && \
-    cat /tmp/mongodb.asc | gpg --dearmor -o /usr/share/keyrings/mongodb-server-7.0.gpg && \
-    echo "deb [ arch=amd64,arm64 signed-by=/usr/share/keyrings/mongodb-server-7.0.gpg ] https://repo.mongodb.org/apt/ubuntu focal/mongodb-org/7.0 multiverse" | tee /etc/apt/sources.list.d/mongodb-org-7.0.list && \
+# 4. Instalasi MongoDB 4.4 (Versi terakhir tanpa butuh AVX)
+RUN wget -qO - www.mongodb.org | gpg --dearmor -o /usr/share/keyrings/mongodb-server-4.4.gpg && \
+    echo "deb [ arch=amd64,arm64 signed-by=/usr/share/keyrings/mongodb-server-4.4.gpg ] repo.mongodb.org focal/mongodb-org/4.4 multiverse" | tee /etc/apt/sources.list.d/mongodb-org-4.4.list && \
     apt-get update && \
-    apt-get install -y mongodb-org
+    apt-get install -y mongodb-org=4.4.29 mongodb-org-server=4.4.29 mongodb-org-shell=4.4.29 mongodb-org-mongos=4.4.29 mongodb-org-tools=4.4.29
+
+
+
+# # 4. Instalasi MongoDB 7.0 (Simpan file GPG dulu baru dearmor)
+# RUN wget -qO - https://pgp.mongodb.com/server-7.0.asc > /tmp/mongodb.asc && \
+#     cat /tmp/mongodb.asc | gpg --dearmor -o /usr/share/keyrings/mongodb-server-7.0.gpg && \
+#     echo "deb [ arch=amd64,arm64 signed-by=/usr/share/keyrings/mongodb-server-7.0.gpg ] https://repo.mongodb.org/apt/ubuntu focal/mongodb-org/7.0 multiverse" | tee /etc/apt/sources.list.d/mongodb-org-7.0.list && \
+#     apt-get update && \
+#     apt-get install -y mongodb-org
 
 # 5. Instalasi GenieACS
 RUN npm install -g genieacs@1.2.13

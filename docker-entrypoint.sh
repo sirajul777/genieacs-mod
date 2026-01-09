@@ -89,12 +89,17 @@ EOF
 
 cp -r /var/frontend/* /usr/lib/node_modules/genieacs/
 
-## 3. Jalankan MongoDB (Wajib pakai --fork agar script lanjut ke bawah)
-# Hapus lock file dan file sementara
-rm -rf /var/lib/mongodb/mongod.lock
-rm -rf /var/lib/mongodb/journal/WiredTigerLog.*
+# Ambil alih kepemilikan folder secara paksa di dalam container
 chown -R genieacs:genieacs /var/lib/mongodb /var/log/genieacs
-sudo -u genieacs mongod --dbpath /var/lib/mongodb --bind_ip_all 
+
+# Hapus lock file jika ada
+rm -f /var/lib/mongodb/mongod.lock
+
+# Jalankan mongod (Gunakan mode background agar log muncul di terminal jika gagal)
+sudo -u genieacs mongod --dbpath /var/lib/mongodb --bind_ip_all &
+
+# Tunggu mongo sampai siap
+sleep 5
 
 # 4. Tunggu MongoDB siap sebelum lanjut
 echo "Waiting for MongoDB to start..."

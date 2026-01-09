@@ -89,17 +89,16 @@ EOF
 
 cp -r /var/frontend/* /usr/lib/node_modules/genieacs/
 
-# Ambil alih kepemilikan folder secara paksa di dalam container
-chown -R genieacs:genieacs /var/lib/mongodb /var/log/genieacs
-
-# Hapus lock file jika ada
+# Hapus lock file secara paksa
 rm -f /var/lib/mongodb/mongod.lock
 
-# Jalankan mongod (Gunakan mode background agar log muncul di terminal jika gagal)
-sudo -u genieacs mongod --dbpath /var/lib/mongodb --bind_ip_all &
+# Ambil alih kepemilikan folder di dalam container
+chown -R genieacs:genieacs /var/lib/mongodb /var/log/genieacs
 
-# Tunggu mongo sampai siap
-sleep 5
+# Jalankan mongod sebagai user genieacs
+# Kita gunakan --fork agar script bisa lanjut menjalankan GenieACS
+sudo -u genieacs mongod --dbpath /var/lib/mongodb --bind_ip_all --fork --logpath /var/log/genieacs/mongodb.log
+
 
 # 4. Tunggu MongoDB siap sebelum lanjut
 echo "Waiting for MongoDB to start..."

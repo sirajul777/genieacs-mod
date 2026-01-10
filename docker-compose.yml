@@ -5,7 +5,7 @@ services:
   mongo:
     image: mongo:4.4
     container_name: genieacs_mongo
-    restart: always
+    restart: unless-stopped
     user: root
     volumes:
       - /home/youruser/genieacs-data/db:/data/db 
@@ -15,7 +15,13 @@ services:
     ports:
       - "27018:27017"
     # Menonaktifkan sistemctl yang menyebabkan error di docker
-    command: mongod --bind_ip_all
+    # command: mongod --bind_ip_all
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 40s
 
   # # Layanan Database Redis
   # redis:

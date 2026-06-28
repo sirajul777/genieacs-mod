@@ -1,18 +1,24 @@
+version: "3.3"
+
 services:
-  # Layanan Database MongoDB (Ditingkatkan ke versi 5.0 demi kestabilan VPS Modern)
+  # Layanan Database MongoDB
   mongo:
-    image: mongo:5.0
+    image: mongo:4.4
     container_name: genieacs_mongo
     restart: unless-stopped
-    # PERBAIKAN: Menambahkan flag kompatibilitas kernel agar tidak crash di VPS murah/modern
-    command: mongod --wiredTigerCacheSizeGB 0.5
+    user: root
     volumes:
-      - mongo_db_data:/data/db
-      - mongo_config_data:/data/configdb
+      - /home/wafinet/genieacs-mod/data/db:/data/db
+      - /home/wafinet/genieacs-mod/data/configdb:/data/configdb
     networks:
       - genieacs_network
     ports:
       - "27018:27017"
+    healthcheck:
+      test: ["CMD", "mongo", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
 
   # Layanan Aplikasi GenieACS
   genieacs:
@@ -22,7 +28,6 @@ services:
     networks:
       - genieacs_network
     environment:
-      # Koneksi disesuaikan secara otomatis
       GENIEACS_MONGODB_CONNECTION_URL: "mongodb://mongo:27017/genieacs?authSource=admin"
     ports:
       - "3001:3000" # Web UI
@@ -30,15 +35,10 @@ services:
       - "1557:7557" # NBI
       - "1567:7567" # FS
     volumes:
-      - genieacs_logs:/var/log/genieacs
+      - /home/wafinet/genieacs-mod/data/logs:/var/log/genieacs
     depends_on:
       - mongo
 
 networks:
   genieacs_network:
     driver: bridge
-
-volumes:
-  mongo_db_data:
-  mongo_config_data:
-  genieacs_logs:

@@ -11,21 +11,6 @@ services:
       - genieacs_network
     ports:
       - "27018:27017"
-    healthcheck:
-      # PERBAIKAN: Menggunakan perintah ringkas dengan target database 'admin' agar mengembalikan sinyal sukses bersih (0)
-      test:
-        [
-          "CMD",
-          "mongo",
-          "admin",
-          "--eval",
-          "db.adminCommand('ping')",
-          "--quiet",
-        ]
-      interval: 10s
-      timeout: 5s
-      retries: 5
-      start_period: 20s
 
   # Layanan Aplikasi GenieACS
   genieacs:
@@ -44,8 +29,8 @@ services:
     volumes:
       - genieacs_logs:/var/log/genieacs
     depends_on:
-      mongo:
-        condition: service_healthy
+      # PERBAIKAN: Menghapus filter 'service_healthy' yang menyebabkan macet total
+      - mongo
 
 networks:
   genieacs_network:

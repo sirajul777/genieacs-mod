@@ -35,7 +35,7 @@ services:
       - "1557:7557" # NBI
       - "1567:7567" # FS
     volumes:
-      - /home/wafinet/genieacs-mod/data/logs:/var/log/genieacs
+      - /root/genieacs-mod/data/logs:/var/log/genieacs
     depends_on:
       - mongo
 

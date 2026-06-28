@@ -34,7 +34,8 @@ RUN mkdir -p /opt/genieacs /opt/genieacs/ext /var/log/genieacs && \
 
 # 7. Copy file & entrypoint
 COPY --chown=genieacs:genieacs genieacs /var/frontend/
-COPY --chown=genieacs:genieacs genieacs-backup/genieacs /usr/lib/node_modules/genieacs/db
+# PERBAIKAN: Jalur disesuaikan ke /usr/local/lib agar bisa dibaca oleh script entrypoint Anda
+COPY --chown=genieacs:genieacs genieacs-backup/genieacs /usr/local/lib/node_modules/genieacs/db
 COPY docker-entrypoint.sh /usr/local/bin/
 RUN chmod +x /usr/local/bin/docker-entrypoint.sh
 

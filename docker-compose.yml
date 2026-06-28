@@ -12,16 +12,20 @@ services:
     ports:
       - "27018:27017"
     healthcheck:
-      # PERBAIKAN: Menggunakan pembungkus CMD-SHELL dengan target IP lokal 127.0.0.1 agar lulus sensor keamanan
+      # PERBAIKAN: Menggunakan perintah ringkas dengan target database 'admin' agar mengembalikan sinyal sukses bersih (0)
       test:
         [
-          "CMD-SHELL",
-          'mongo --host 127.0.0.1 --eval ''db.adminCommand("ping")'' --quiet || exit 1',
+          "CMD",
+          "mongo",
+          "admin",
+          "--eval",
+          "db.adminCommand('ping')",
+          "--quiet",
         ]
       interval: 10s
       timeout: 5s
       retries: 5
-      start_period: 30s # Memberikan waktu bernapas bagi mesin database untuk memformat storage internal
+      start_period: 20s
 
   # Layanan Aplikasi GenieACS
   genieacs:

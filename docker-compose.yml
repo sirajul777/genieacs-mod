@@ -5,7 +5,6 @@ services:
     container_name: genieacs_mongo
     restart: unless-stopped
     volumes:
-      # PERBAIKAN: Menggunakan Docker Named Volumes untuk menghindari proteksi AppArmor/SELinux VPS
       - mongo_db_data:/data/db
       - mongo_config_data:/data/configdb
     networks:
@@ -13,10 +12,16 @@ services:
     ports:
       - "27018:27017"
     healthcheck:
-      test: ["CMD", "mongo", "--eval", "db.adminCommand('ping')"]
+      # PERBAIKAN: Menggunakan pembungkus CMD-SHELL dengan target IP lokal 127.0.0.1 agar lulus sensor keamanan
+      test:
+        [
+          "CMD-SHELL",
+          'mongo --host 127.0.0.1 --eval ''db.adminCommand("ping")'' --quiet || exit 1',
+        ]
       interval: 10s
       timeout: 5s
       retries: 5
+      start_period: 30s # Memberikan waktu bernapas bagi mesin database untuk memformat storage internal
 
   # Layanan Aplikasi GenieACS
   genieacs:
@@ -42,7 +47,6 @@ networks:
   genieacs_network:
     driver: bridge
 
-# PERBAIKAN: Deklarasikan nama storage engine internal Docker
 volumes:
   mongo_db_data:
   mongo_config_data:

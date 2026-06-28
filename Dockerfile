@@ -59,7 +59,7 @@ RUN mkdir -p /opt/genieacs /opt/genieacs/ext /var/log/genieacs /var/lib/mongodb 
     chown -R genieacs:genieacs /opt/genieacs /var/log/genieacs /var/lib/mongodb
 
 # 7. Copy file & entrypoint (Pastikan path lokal benar)
-COPY --chown=genieacs:genieacs genieacs /var/frontend/
+COPY --chown=genieacs:genieacs genieacs /usr/local/lib/node_modules/genieacs
 COPY --chown=genieacs:genieacs genieacs-backup/genieacs /usr/lib/node_modules/genieacs/db
 COPY docker-entrypoint.sh /usr/local/bin/
 RUN chmod +x /usr/local/bin/docker-entrypoint.sh

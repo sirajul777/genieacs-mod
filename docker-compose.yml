@@ -1,9 +1,11 @@
 services:
-  # Layanan Database MongoDB
+  # Layanan Database MongoDB (Ditingkatkan ke versi 5.0 demi kestabilan VPS Modern)
   mongo:
-    image: mongo:4.4
+    image: mongo:5.0
     container_name: genieacs_mongo
     restart: unless-stopped
+    # PERBAIKAN: Menambahkan flag kompatibilitas kernel agar tidak crash di VPS murah/modern
+    command: mongod --wiredTigerCacheSizeGB 0.5
     volumes:
       - mongo_db_data:/data/db
       - mongo_config_data:/data/configdb
@@ -20,6 +22,7 @@ services:
     networks:
       - genieacs_network
     environment:
+      # Koneksi disesuaikan secara otomatis
       GENIEACS_MONGODB_CONNECTION_URL: "mongodb://mongo:27017/genieacs?authSource=admin"
     ports:
       - "3001:3000" # Web UI
@@ -29,7 +32,6 @@ services:
     volumes:
       - genieacs_logs:/var/log/genieacs
     depends_on:
-      # PERBAIKAN: Menghapus filter 'service_healthy' yang menyebabkan macet total
       - mongo
 
 networks:

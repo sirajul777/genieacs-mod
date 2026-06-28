@@ -8,7 +8,6 @@ services:
     restart: unless-stopped
     user: root
     volumes:
-      # PERBAIKAN: Menggunakan path absolut VPS Anda secara akurat
       - /home/wafinet/genieacs-mod/data/db:/data/db
       - /home/wafinet/genieacs-mod/data/configdb:/data/configdb
     networks:
@@ -20,7 +19,6 @@ services:
       interval: 10s
       timeout: 5s
       retries: 5
-      start_period: 40s
 
   # Layanan Aplikasi GenieACS
   genieacs:
@@ -30,7 +28,7 @@ services:
     networks:
       - genieacs_network
     environment:
-      GENIEACS_MONGODB_CONNECTION_URL: mongodb://mongo:27017/genieacs?authSource=admin
+      GENIEACS_MONGODB_CONNECTION_URL: "mongodb://mongo:27017/genieacs?authSource=admin"
     ports:
       - "3001:3000" # Web UI
       - "1547:7547" # CWMP (Untuk koneksi MikroTik)
@@ -39,8 +37,7 @@ services:
     volumes:
       - /home/wafinet/genieacs-mod/data/logs:/var/log/genieacs
     depends_on:
-      mongo:
-        condition: service_healthy
+      - mongo
 
 networks:
   genieacs_network:

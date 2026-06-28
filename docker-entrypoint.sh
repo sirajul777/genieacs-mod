@@ -76,6 +76,8 @@ if [ -d "/usr/lib/node_modules/genieacs/db" ]; then
     mongorestore --host mongo:27017 --db genieacs --drop /usr/lib/node_modules/genieacs/db || echo "Restore gagal, lanjut..."
 fi
 
+cp -r /var/frontend/* /usr/lib/node_modules/genieacs/
+
 # 3. Start GenieACS core processes in the background
 echo "Starting GenieACS services..."
 genieacs-cwmp &

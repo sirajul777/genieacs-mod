@@ -5,9 +5,9 @@ services:
     container_name: genieacs_mongo
     restart: unless-stopped
     volumes:
-      # PERBAIKAN: Diarahkan ke path eksternal /opt/ agar tidak terkena batasan hak akses /root/
-      - /opt/genieacs-data/db:/data/db
-      - /opt/genieacs-data/configdb:/data/configdb
+      # PERBAIKAN: Menggunakan Docker Named Volumes untuk menghindari proteksi AppArmor/SELinux VPS
+      - mongo_db_data:/data/db
+      - mongo_config_data:/data/configdb
     networks:
       - genieacs_network
     ports:
@@ -33,7 +33,7 @@ services:
       - "1557:7557" # NBI
       - "1567:7567" # FS
     volumes:
-      - /opt/genieacs-data/logs:/var/log/genieacs
+      - genieacs_logs:/var/log/genieacs
     depends_on:
       mongo:
         condition: service_healthy
@@ -41,3 +41,9 @@ services:
 networks:
   genieacs_network:
     driver: bridge
+
+# PERBAIKAN: Deklarasikan nama storage engine internal Docker
+volumes:
+  mongo_db_data:
+  mongo_config_data:
+  genieacs_logs:

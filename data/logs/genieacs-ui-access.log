@@ -1,0 +1,159 @@
+2026-06-28T08:50:07.640Z [INFO] ::ffff:180.248.60.98: Log in; username="siwarnet" method="local"
+2026-06-28T08:50:08.109Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="Events.Inform > 1782636387870" count=0
+2026-06-28T08:50:08.110Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="Events.Inform < 1782549907870 AND Events.Inform > 1782377107870" count=0
+2026-06-28T08:50:08.123Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="Events.Inform < 1782636387870 AND Events.Inform > 1782549907870" count=0
+2026-06-28T08:50:08.125Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="Events.Inform < 1782377107870 AND Events.Inform > 1782031507870" count=0
+2026-06-28T08:50:08.141Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="Events.Inform < 1780044307870" count=34
+2026-06-28T08:50:08.147Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="Events.Inform < 1782031507870 AND Events.Inform > 1780044307870" count=0
+2026-06-28T08:50:08.258Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="VirtualParameters.getponmode = \"EPON\" OR VirtualParameters.getponmode = \"X_CU_EPON\"" count=0
+2026-06-28T08:50:08.259Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="VirtualParameters.getponmode = \"GPON\" OR VirtualParameters.getponmode = \"X_CU_GPON\"" count=34
+2026-06-28T08:50:08.261Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="VirtualParameters.RXPower > \"-21\" AND VirtualParameters.RXPower < \"-25.99\"" count=17
+2026-06-28T08:50:08.319Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="DeviceID.Manufacturer = \"FiberHome\"" count=25
+2026-06-28T08:50:08.320Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="DeviceID.Manufacturer = \"Huawei Technologies Co., Ltd\" OR DeviceID.Manufacturer = \"EcomTech Technologies Co., Ltd\"" count=2
+2026-06-28T08:50:08.321Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="DeviceID.Manufacturer = \"ZIONCOM\"" count=0
+2026-06-28T08:50:08.371Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="VirtualParameters.getponmode = \"Ethernet\" OR VirtualParameters.getponmode = \"\"" count=0
+2026-06-28T08:50:08.372Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="VirtualParameters.RXPower <= \"-21\" OR VirtualParameters.RXPower > \"-50\" AND VirtualParameters.RXPower <> \"N/A\"" count=15
+2026-06-28T08:50:08.376Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="VirtualParameters.RXPower >= \"-26\" AND VirtualParameters.RXPower <> \"N/A\" AND VirtualParameters.RXPower < \"-50\"" count=2
+2026-06-28T08:50:08.419Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="DeviceID.Manufacturer = \"ZTE\"" count=5
+2026-06-28T08:50:08.420Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="DeviceID.Manufacturer = \"MikroTik\"" count=0
+2026-06-28T08:50:08.421Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="DeviceID.Manufacturer <> \"MikroTik\" AND DeviceID.Manufacturer <> \"ZTE\" AND DeviceID.Manufacturer <> \"ZIONCOM\" AND DeviceID.Manufacturer <> \"EcomTech Technologies Co., Ltd\" AND DeviceID.Manufacturer <> \"FiberHome\" AND DeviceID.Manufacturer <> \"Huawei Technologies Co., Ltd\"" count=2
+2026-06-28T08:50:08.432Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="Events.Registered > 1782549907870" count=0
+2026-06-28T08:50:08.433Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="Events.Registered > 1782031507870 AND Events.Registered < 1782549907870" count=0
+2026-06-28T08:50:08.434Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="Events.Registered > 1780044307870 AND Events.Registered < 1782031507870" count=0
+2026-06-28T08:50:08.479Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="VirtualParameters.gettemp >= \"70\" AND VirtualParameters.gettemp <> \"N/A\"" count=0
+2026-06-28T08:50:08.502Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="VirtualParameters.gettemp <= \"45\"" count=22
+2026-06-28T08:50:08.503Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="VirtualParameters.gettemp > \"45\" AND VirtualParameters.gettemp < \"60\"" count=10
+2026-06-28T08:50:08.504Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="VirtualParameters.gettemp >= \"65\" AND VirtualParameters.gettemp < \"70\"" count=0
+2026-06-28T08:50:15.103Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="true" count=34
+2026-06-28T08:50:15.104Z [INFO] siwarnet@::ffff:180.248.60.98: Query devices; filter="true" limit=1 skip=999 sort={"DeviceID.ID":1} projection={"DeviceID.ID":1}
+2026-06-28T08:50:15.156Z [INFO] siwarnet@::ffff:180.248.60.98: Query devices; filter="true"
+2026-06-28T08:50:24.705Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="000AC2-HG6145D2-FHTT9D435148"
+2026-06-28T08:50:24.833Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="000AC2-HG6145D2-FHTT9DA72F90"
+2026-06-28T08:50:24.856Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="000AC2-HG6145D2-FHTT9C84C240"
+2026-06-28T08:50:24.885Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="000AC2-HG6145D2-FHTT9D26C5C0"
+2026-06-28T08:50:24.885Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="000AC2-HG6145D2-FHTT9D2FC0A0"
+2026-06-28T08:50:24.892Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="000AC2-HG6145D2-FHTT9D1F7560"
+2026-06-28T08:50:24.893Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="000AC2-HG6145D2-FHTT9D46E748"
+2026-06-28T08:50:24.985Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="000AC2-HG6145D2-FHTT9DBD0A78"
+2026-06-28T08:50:24.987Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="000AC2-HG6145D2-FHTT9DCE4540"
+2026-06-28T08:50:25.015Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="000AC2-HG6145D2-FHTT9DDF94C0"
+2026-06-28T08:50:25.022Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="000AC2-HG6145D2-FHTT9DBA57E8"
+2026-06-28T08:50:25.045Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="000AC2-HG6145D2-FHTT9DCA9170"
+2026-06-28T08:50:25.047Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="000AC2-HG6145D2-FHTT9DAB1AB8"
+2026-06-28T08:50:25.172Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="000AC2-HG6145D2-FHTTC009ACE8"
+2026-06-28T08:50:25.199Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="000AC2-HG6145D2-FHTTC0325362"
+2026-06-28T08:50:25.203Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="000AC2-HG6145D2-FHTTC05AD6A2"
+2026-06-28T08:50:25.222Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="000AC2-HG6145D2-FHTT9DE50F68"
+2026-06-28T08:50:25.227Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="000AC2-HG6145D2-FHTT9DE58298"
+2026-06-28T08:50:25.235Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="000AC2-HG6145D2-FHTT9E758E80"
+2026-06-28T08:50:25.253Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="000AC2-HG6145D2-FHTTC05FE58D"
+2026-06-28T08:50:25.274Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="000AC2-HG6145D2-FHTTC06066C5"
+2026-06-28T08:50:25.278Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="000AC2-HG6145D2-FHTTC0932140"
+2026-06-28T08:50:25.301Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="00259E-HG8245H-48575443393EE94E"
+2026-06-28T08:50:25.329Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="000AC2-HG6145D2-FHTTC098285A"
+2026-06-28T08:50:25.350Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="000AC2-HG6145D2-FHTTC0E38821"
+2026-06-28T08:50:25.352Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="000AC2-HG6145D2-FHTTC0FD110F"
+2026-06-28T08:50:25.373Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="00259E-HG8245H-4857544339FAF94E"
+2026-06-28T08:50:25.409Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="1C25E1-GM220%2DS-CIOT117A71A8"
+2026-06-28T08:50:25.445Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="301F48-F670-ZTEGD4BA6520"
+2026-06-28T08:50:25.474Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="60BD2C-G%2D1425G%2DB-ALCLB426D4DD"
+2026-06-28T08:50:25.512Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="A0092E-F670-ZTEGD0381E05"
+2026-06-28T08:50:25.514Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="E4CA12-F609-ZTEGC865639F"
+2026-06-28T08:50:25.516Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="ECF0FE-F609-ZTEGC88D7EC4"
+2026-06-28T08:50:25.519Z [INFO] siwarnet@::ffff:180.248.60.98: Delete devices; id="B8DD71-F670L-ZTEGC456C7BE"
+2026-06-28T08:50:25.595Z [INFO] siwarnet@::ffff:180.248.60.98: Query devices; filter="true" limit=1 skip=999 sort={"DeviceID.ID":1} projection={"DeviceID.ID":1}
+2026-06-28T08:50:25.599Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="true" count=0
+2026-06-28T08:50:25.664Z [INFO] siwarnet@::ffff:180.248.60.98: Query devices; filter="true"
+2026-06-28T08:50:27.881Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="Events.Inform < 1782549927687 AND Events.Inform > 1782377127687" count=0
+2026-06-28T08:50:27.884Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="Events.Inform < 1780044327687" count=0
+2026-06-28T08:50:27.885Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="Events.Inform < 1782636407687 AND Events.Inform > 1782549927687" count=0
+2026-06-28T08:50:27.885Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="Events.Inform > 1782636407687" count=0
+2026-06-28T08:50:27.886Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="Events.Inform < 1782377127687 AND Events.Inform > 1782031527687" count=0
+2026-06-28T08:50:27.886Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="Events.Inform < 1782031527687 AND Events.Inform > 1780044327687" count=0
+2026-06-28T08:50:27.941Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="VirtualParameters.getponmode = \"EPON\" OR VirtualParameters.getponmode = \"X_CU_EPON\"" count=0
+2026-06-28T08:50:27.942Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="VirtualParameters.getponmode = \"GPON\" OR VirtualParameters.getponmode = \"X_CU_GPON\"" count=0
+2026-06-28T08:50:27.942Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="VirtualParameters.RXPower > \"-21\" AND VirtualParameters.RXPower < \"-25.99\"" count=0
+2026-06-28T08:50:28.010Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="DeviceID.Manufacturer = \"Huawei Technologies Co., Ltd\" OR DeviceID.Manufacturer = \"EcomTech Technologies Co., Ltd\"" count=0
+2026-06-28T08:50:28.011Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="DeviceID.Manufacturer = \"FiberHome\"" count=0
+2026-06-28T08:50:28.012Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="DeviceID.Manufacturer = \"ZIONCOM\"" count=0
+2026-06-28T08:50:28.054Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="VirtualParameters.getponmode = \"Ethernet\" OR VirtualParameters.getponmode = \"\"" count=0
+2026-06-28T08:50:28.055Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="VirtualParameters.RXPower <= \"-21\" OR VirtualParameters.RXPower > \"-50\" AND VirtualParameters.RXPower <> \"N/A\"" count=0
+2026-06-28T08:50:28.055Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="VirtualParameters.RXPower >= \"-26\" AND VirtualParameters.RXPower <> \"N/A\" AND VirtualParameters.RXPower < \"-50\"" count=0
+2026-06-28T08:50:28.063Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="DeviceID.Manufacturer = \"MikroTik\"" count=0
+2026-06-28T08:50:28.064Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="DeviceID.Manufacturer = \"ZTE\"" count=0
+2026-06-28T08:50:28.064Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="DeviceID.Manufacturer <> \"MikroTik\" AND DeviceID.Manufacturer <> \"ZTE\" AND DeviceID.Manufacturer <> \"ZIONCOM\" AND DeviceID.Manufacturer <> \"EcomTech Technologies Co., Ltd\" AND DeviceID.Manufacturer <> \"FiberHome\" AND DeviceID.Manufacturer <> \"Huawei Technologies Co., Ltd\"" count=0
+2026-06-28T08:50:28.100Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="Events.Registered > 1782549927687" count=0
+2026-06-28T08:50:28.100Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="Events.Registered > 1782031527687 AND Events.Registered < 1782549927687" count=0
+2026-06-28T08:50:28.101Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="Events.Registered > 1780044327687 AND Events.Registered < 1782031527687" count=0
+2026-06-28T08:50:28.135Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="VirtualParameters.gettemp <= \"45\"" count=0
+2026-06-28T08:50:28.136Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="VirtualParameters.gettemp > \"45\" AND VirtualParameters.gettemp < \"60\"" count=0
+2026-06-28T08:50:28.136Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="VirtualParameters.gettemp >= \"65\" AND VirtualParameters.gettemp < \"70\"" count=0
+2026-06-28T08:50:28.143Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="VirtualParameters.gettemp >= \"70\" AND VirtualParameters.gettemp <> \"N/A\"" count=0
+2026-06-28T08:50:30.800Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="true" count=0
+2026-06-28T08:50:30.797Z [INFO] siwarnet@::ffff:180.248.60.98: Query devices; filter="true" limit=1 skip=999 sort={"DeviceID.ID":1} projection={"DeviceID.ID":1}
+2026-06-28T08:50:30.845Z [INFO] siwarnet@::ffff:180.248.60.98: Query devices; filter="true"
+2026-06-28T08:50:31.723Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="true" count=0
+2026-06-28T08:50:31.723Z [INFO] siwarnet@::ffff:180.248.60.98: Query devices; filter="true" limit=1 skip=999 sort={"DeviceID.ID":1} projection={"DeviceID.ID":1}
+2026-06-28T08:50:31.772Z [INFO] siwarnet@::ffff:180.248.60.98: Query devices; filter="true"
+2026-06-28T08:50:33.552Z [INFO] siwarnet@::ffff:180.248.60.98: Count faults; filter="true" count=0
+2026-06-28T08:50:33.552Z [INFO] siwarnet@::ffff:180.248.60.98: Query faults; filter="true" limit=1 skip=999 sort={"_id":1} projection={"_id":1}
+2026-06-28T08:50:33.598Z [INFO] siwarnet@::ffff:180.248.60.98: Query faults; filter="true"
+2026-06-28T08:50:35.521Z [INFO] siwarnet@::ffff:180.248.60.98: Query presets; filter="true" limit=1 skip=999 sort={"_id":1} projection={"_id":1}
+2026-06-28T08:50:35.531Z [INFO] siwarnet@::ffff:180.248.60.98: Count presets; filter="true" count=3
+2026-06-28T08:50:35.570Z [INFO] siwarnet@::ffff:180.248.60.98: Query provisions; filter="true"
+2026-06-28T08:50:35.570Z [INFO] siwarnet@::ffff:180.248.60.98: Query presets; filter="true"
+2026-06-28T08:50:38.311Z [INFO] siwarnet@::ffff:180.248.60.98: Query permissions; filter="true" limit=1 skip=999 sort={"_id":1} projection={"_id":1}
+2026-06-28T08:50:38.316Z [INFO] siwarnet@::ffff:180.248.60.98: Count permissions; filter="true" count=15
+2026-06-28T08:50:38.353Z [INFO] siwarnet@::ffff:180.248.60.98: Query permissions; filter="true"
+2026-06-28T08:50:39.992Z [INFO] siwarnet@::ffff:180.248.60.98: Query config; filter="true"
+2026-06-28T08:50:40.741Z [INFO] siwarnet@::ffff:180.248.60.98: Query users; filter="true" limit=1 skip=999 sort={"_id":1} projection={"_id":1}
+2026-06-28T08:50:40.753Z [INFO] siwarnet@::ffff:180.248.60.98: Count users; filter="true" count=3
+2026-06-28T08:50:41.770Z [INFO] siwarnet@::ffff:180.248.60.98: Query users; filter="true"
+2026-06-28T08:50:41.770Z [INFO] siwarnet@::ffff:180.248.60.98: Query permissions; filter="true"
+2026-06-28T08:50:43.888Z [INFO] siwarnet@::ffff:180.248.60.98: Query config; filter="true"
+2026-06-28T08:50:55.092Z [INFO] siwarnet@::ffff:180.248.60.98: Query config; filter="true"
+2026-06-28T08:51:36.707Z [INFO] siwarnet@::ffff:180.248.60.98: Count files; filter="true" count=0
+2026-06-28T08:51:36.736Z [INFO] siwarnet@::ffff:180.248.60.98: Query files; filter="true" limit=1 skip=999 sort={"_id":1} projection={"_id":1}
+2026-06-28T08:51:36.780Z [INFO] siwarnet@::ffff:180.248.60.98: Query files; filter="true"
+2026-06-28T08:51:38.690Z [INFO] siwarnet@::ffff:180.248.60.98: Query devices; filter="true" limit=1 skip=999 sort={"DeviceID.ID":1} projection={"DeviceID.ID":1}
+2026-06-28T08:51:38.694Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="true" count=0
+2026-06-28T08:51:38.735Z [INFO] siwarnet@::ffff:180.248.60.98: Query devices; filter="true"
+2026-06-28T08:51:40.685Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="Events.Inform > 1782636480500" count=0
+2026-06-28T08:51:40.686Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="Events.Inform < 1782636480500 AND Events.Inform > 1782550000500" count=0
+2026-06-28T08:51:40.717Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="Events.Inform < 1782550000500 AND Events.Inform > 1782377200500" count=0
+2026-06-28T08:51:40.732Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="Events.Inform < 1780044400500" count=0
+2026-06-28T08:51:40.752Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="VirtualParameters.getponmode = \"EPON\" OR VirtualParameters.getponmode = \"X_CU_EPON\"" count=0
+2026-06-28T08:51:40.762Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="Events.Inform < 1782377200500 AND Events.Inform > 1782031600500" count=0
+2026-06-28T08:51:40.763Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="Events.Inform < 1782031600500 AND Events.Inform > 1780044400500" count=0
+2026-06-28T08:51:40.754Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="VirtualParameters.getponmode = \"GPON\" OR VirtualParameters.getponmode = \"X_CU_GPON\"" count=0
+2026-06-28T08:51:40.832Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="DeviceID.Manufacturer = \"Huawei Technologies Co., Ltd\" OR DeviceID.Manufacturer = \"EcomTech Technologies Co., Ltd\"" count=0
+2026-06-28T08:51:40.833Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="DeviceID.Manufacturer = \"FiberHome\"" count=0
+2026-06-28T08:51:40.854Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="VirtualParameters.getponmode = \"Ethernet\" OR VirtualParameters.getponmode = \"\"" count=0
+2026-06-28T08:51:40.867Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="VirtualParameters.RXPower > \"-21\" AND VirtualParameters.RXPower < \"-25.99\"" count=0
+2026-06-28T08:51:40.868Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="VirtualParameters.RXPower <= \"-21\" OR VirtualParameters.RXPower > \"-50\" AND VirtualParameters.RXPower <> \"N/A\"" count=0
+2026-06-28T08:51:40.877Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="DeviceID.Manufacturer = \"ZIONCOM\"" count=0
+2026-06-28T08:51:40.878Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="DeviceID.Manufacturer = \"ZTE\"" count=0
+2026-06-28T08:51:40.891Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="DeviceID.Manufacturer = \"MikroTik\"" count=0
+2026-06-28T08:51:40.910Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="DeviceID.Manufacturer <> \"MikroTik\" AND DeviceID.Manufacturer <> \"ZTE\" AND DeviceID.Manufacturer <> \"ZIONCOM\" AND DeviceID.Manufacturer <> \"EcomTech Technologies Co., Ltd\" AND DeviceID.Manufacturer <> \"FiberHome\" AND DeviceID.Manufacturer <> \"Huawei Technologies Co., Ltd\"" count=0
+2026-06-28T08:51:40.911Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="Events.Registered > 1782550000500" count=0
+2026-06-28T08:51:40.924Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="Events.Registered > 1782031600500 AND Events.Registered < 1782550000500" count=0
+2026-06-28T08:51:40.925Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="Events.Registered > 1780044400500 AND Events.Registered < 1782031600500" count=0
+2026-06-28T08:51:40.961Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="VirtualParameters.gettemp >= \"70\" AND VirtualParameters.gettemp <> \"N/A\"" count=0
+2026-06-28T08:51:40.985Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="VirtualParameters.gettemp <= \"45\"" count=0
+2026-06-28T08:51:41.002Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="VirtualParameters.gettemp >= \"65\" AND VirtualParameters.gettemp < \"70\"" count=0
+2026-06-28T08:51:41.003Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="VirtualParameters.gettemp > \"45\" AND VirtualParameters.gettemp < \"60\"" count=0
+2026-06-28T08:51:41.004Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="VirtualParameters.RXPower >= \"-26\" AND VirtualParameters.RXPower <> \"N/A\" AND VirtualParameters.RXPower < \"-50\"" count=0
+2026-06-28T08:51:42.428Z [INFO] siwarnet@::ffff:180.248.60.98: Query devices; filter="true" limit=1 skip=999 sort={"DeviceID.ID":1} projection={"DeviceID.ID":1}
+2026-06-28T08:51:42.430Z [INFO] siwarnet@::ffff:180.248.60.98: Count devices; filter="true" count=0
+2026-06-28T08:51:42.467Z [INFO] siwarnet@::ffff:180.248.60.98: Query devices; filter="true"
+2026-06-28T08:51:43.154Z [INFO] siwarnet@::ffff:180.248.60.98: Query faults; filter="true" limit=1 skip=999 sort={"_id":1} projection={"_id":1}
+2026-06-28T08:51:43.164Z [INFO] siwarnet@::ffff:180.248.60.98: Count faults; filter="true" count=0
+2026-06-28T08:51:43.203Z [INFO] siwarnet@::ffff:180.248.60.98: Query faults; filter="true"
+2026-06-28T08:51:44.415Z [INFO] siwarnet@::ffff:180.248.60.98: Query faults; filter="true" limit=1 skip=999 sort={"_id":1} projection={"_id":1}
+2026-06-28T08:51:44.418Z [INFO] siwarnet@::ffff:180.248.60.98: Count faults; filter="true" count=0
+2026-06-28T08:51:44.457Z [INFO] siwarnet@::ffff:180.248.60.98: Query faults; filter="true"
+2026-06-28T08:51:45.123Z [INFO] siwarnet@::ffff:180.248.60.98: Count presets; filter="true" count=3
+2026-06-28T08:51:45.142Z [INFO] siwarnet@::ffff:180.248.60.98: Query presets; filter="true" limit=1 skip=999 sort={"_id":1} projection={"_id":1}
+2026-06-28T08:51:45.190Z [INFO] siwarnet@::ffff:180.248.60.98: Query presets; filter="true"
+2026-06-28T08:51:45.193Z [INFO] siwarnet@::ffff:180.248.60.98: Query provisions; filter="true"
+2026-06-28T08:51:47.644Z [INFO] siwarnet@::ffff:180.248.60.98: Query config; filter="true"

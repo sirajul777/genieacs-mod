@@ -1,4 +1,4 @@
-version: '3.8'
+version: "3.8"
 
 services:
   # Layanan Database MongoDB
@@ -8,57 +8,40 @@ services:
     restart: unless-stopped
     user: root
     volumes:
-      - /home/youruser/genieacs-data/db:/data/db 
-      - /home/youruser/genieacs-data/configdb:/data/configdb
+      # PERBAIKAN: Menggunakan path absolut VPS Anda secara akurat
+      - /home/wafinet/genieacs-mod/data/db:/data/db
+      - /home/wafinet/genieacs-mod/data/configdb:/data/configdb
     networks:
       - genieacs_network
     ports:
       - "27018:27017"
-    # Menonaktifkan sistemctl yang menyebabkan error di docker
-    # command: mongod --bind_ip_all
     healthcheck:
-      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      test: ["CMD", "mongo", "--eval", "db.adminCommand('ping')"]
       interval: 10s
       timeout: 5s
       retries: 5
       start_period: 40s
 
-  # # Layanan Database Redis
-  # redis:
-  #   image: redis:6.2
-  #   container_name: genieacs_redis
-  #   restart: always
-  #   volumes:
-  #     - redis-data:/data
-
-  # Layanan Aplikasi GenieACS (menggunakan image kustom Anda)
+  # Layanan Aplikasi GenieACS
   genieacs:
-    image: genieacs-mod:latest # Ganti dengan nama image yang sudah Anda buat
+    image: genieacs-mod:latest
     container_name: genieacs_siwarnet
-    # networks:
-    #   - genieacs_network
     restart: always
+    networks:
+      - genieacs_network
     environment:
-      # # Menghubungkan GenieACS ke kontainer database
-      # GENIEACS_MONGO_URL: mongodb://mongo:27017/genieacs
-      GENIEACS_MONGODB_CONNECTION_URL: mongodb://mongo/genieacs?authSource=admin
-      # GENIEACS_REDIS_URL: redis://redis:6379/
-      # Variabel lingkungan lain dari script install.sh Anda bisa ditambahkan di sini
+      GENIEACS_MONGODB_CONNECTION_URL: mongodb://mongo:27017/genieacs?authSource=admin
     ports:
-      # Format: "HOST_PORT:CONTAINER_PORT"
       - "3001:3000" # Web UI
       - "1547:7547" # CWMP (Untuk koneksi MikroTik)
       - "1557:7557" # NBI
       - "1567:7567" # FS
     volumes:
-      # Data database disimpan di folder lokal agar tidak hilang saat kontainer dihapus
-      - ./data/mongodb:/var/lib/mongodb
-      - ./data/logs:/var/log/genieacs
+      - /home/wafinet/genieacs-mod/data/logs:/var/log/genieacs
+    depends_on:
+      mongo:
+        condition: service_healthy
 
 networks:
   genieacs_network:
     driver: bridge
-
-# volumes:
-#   mongo_db:
-#   mongo_config:

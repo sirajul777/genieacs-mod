@@ -1,15 +1,13 @@
-version: "3.3"
-
 services:
   # Layanan Database MongoDB
   mongo:
     image: mongo:4.4
     container_name: genieacs_mongo
     restart: unless-stopped
-    user: root
     volumes:
-      - /home/wafinet/genieacs-mod/data/db:/data/db
-      - /home/wafinet/genieacs-mod/data/configdb:/data/configdb
+      # PERBAIKAN: Diarahkan ke path eksternal /opt/ agar tidak terkena batasan hak akses /root/
+      - /opt/genieacs-data/db:/data/db
+      - /opt/genieacs-data/configdb:/data/configdb
     networks:
       - genieacs_network
     ports:
@@ -35,9 +33,10 @@ services:
       - "1557:7557" # NBI
       - "1567:7567" # FS
     volumes:
-      - /home/wafinet/genieacs-mod/data/logs:/var/log/genieacs
+      - /opt/genieacs-data/logs:/var/log/genieacs
     depends_on:
-      - mongo
+      mongo:
+        condition: service_healthy
 
 networks:
   genieacs_network:

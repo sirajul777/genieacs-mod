@@ -20,7 +20,7 @@ export GENIEACS_DEBUG_FILE=/var/log/genieacs/genieacs-debug.yaml
 export GENIEACS_EXT_DIR=/opt/genieacs/ext
 export GENIEACS_UI_JWT_SECRET=secret
 # PERBAIKAN: Dipindahkan ke atas agar dibaca OLEH proses genieacs-ui saat dinyalakan
-export GENIEACS_UI_PORT=3001
+export GENIEACS_UI_PORT=3000
 export GENIEACS_CWMP_PORT=1547
 export GENIEACS_NBI_PORT=1557
 export GENIEACS_FS_PORT=1567

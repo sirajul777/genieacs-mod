@@ -3,12 +3,12 @@ set -e
 
 # 1. Setup the environment directory and log files
 mkdir -p /opt/genieacs /var/log/genieacs
-# if [ -d "/var/frontend" ]; then
-#     rm -rf  /usr/local/lib/node_modules/genieacs/public 
-#     rm -rf  /usr/local/lib/node_modules/genieacs/bin 
-#     cp -f /var/frontend/public /usr/local/lib/node_modules/genieacs/ || true
-#     cp -r /var/frontend/bin /usr/local/lib/node_modules/genieacs/ 2>/dev/null || true
-# fi
+if [ -d "/var/frontend" ]; then
+    # rm -rf  /usr/local/lib/node_modules/genieacs/public 
+    # rm -rf  /usr/local/lib/node_modules/genieacs/bin 
+    cp -r /var/frontend/public /usr/local/lib/node_modules/genieacs/ || true
+    cp -r /var/frontend/bin /usr/local/lib/node_modules/genieacs/ 2>/dev/null || true
+fi
 
 # Export variables so the background binaries can read them
 export GENIEACS_MONGODB_CONNECTION_URL="mongodb://mongo:27017/genieacs?authSource=admin"

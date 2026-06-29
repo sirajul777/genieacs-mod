@@ -1,0 +1,627 @@
+2026-06-29T09:27:45.187Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform > 1782725045051" count=0
+2026-06-29T09:27:45.194Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782465765051 AND Events.Inform > 1782120165051" count=0
+2026-06-29T09:27:45.202Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782725045051 AND Events.Inform > 1782638565051" count=0
+2026-06-29T09:27:45.268Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"GPON\" OR VirtualParameters.getponmode = \"X_CU_GPON\"" count=34
+2026-06-29T09:27:45.276Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"EPON\" OR VirtualParameters.getponmode = \"X_CU_EPON\"" count=0
+2026-06-29T09:27:45.212Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782638565051 AND Events.Inform > 1782465765051" count=0
+2026-06-29T09:27:45.525Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower > \"-21\" AND VirtualParameters.RXPower < \"-25.99\"" count=17
+2026-06-29T09:27:45.534Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower >= \"-26\" AND VirtualParameters.RXPower <> \"N/A\" AND VirtualParameters.RXPower < \"-50\"" count=2
+2026-06-29T09:27:45.614Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"Huawei Technologies Co., Ltd\" OR DeviceID.Manufacturer = \"EcomTech Technologies Co., Ltd\"" count=2
+2026-06-29T09:27:45.621Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"FiberHome\"" count=25
+2026-06-29T09:27:45.652Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZIONCOM\"" count=0
+2026-06-29T09:27:45.656Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZTE\"" count=5
+2026-06-29T09:27:45.760Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"MikroTik\"" count=0
+2026-06-29T09:27:45.777Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782120165051 AND Events.Inform > 1780132965051" count=0
+2026-06-29T09:27:45.771Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer <> \"MikroTik\" AND DeviceID.Manufacturer <> \"ZTE\" AND DeviceID.Manufacturer <> \"ZIONCOM\" AND DeviceID.Manufacturer <> \"EcomTech Technologies Co., Ltd\" AND DeviceID.Manufacturer <> \"FiberHome\" AND DeviceID.Manufacturer <> \"Huawei Technologies Co., Ltd\"" count=2
+2026-06-29T09:27:45.808Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"Ethernet\" OR VirtualParameters.getponmode = \"\"" count=0
+2026-06-29T09:27:45.822Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower <= \"-21\" OR VirtualParameters.RXPower > \"-50\" AND VirtualParameters.RXPower <> \"N/A\"" count=15
+2026-06-29T09:27:45.838Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782638565051" count=0
+2026-06-29T09:27:45.858Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782120165051 AND Events.Registered < 1782638565051" count=0
+2026-06-29T09:27:45.921Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"65\" AND VirtualParameters.gettemp < \"70\"" count=0
+2026-06-29T09:27:45.925Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"70\" AND VirtualParameters.gettemp <> \"N/A\"" count=0
+2026-06-29T09:27:46.007Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1780132965051 AND Events.Registered < 1782120165051" count=0
+2026-06-29T09:27:46.016Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp <= \"45\"" count=22
+2026-06-29T09:27:46.020Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp > \"45\" AND VirtualParameters.gettemp < \"60\"" count=10
+2026-06-29T09:27:46.026Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1780132965051" count=34
+2026-06-29T09:27:50.081Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="true" limit=1 skip=999 sort={"DeviceID.ID":1} projection={"DeviceID.ID":1}
+2026-06-29T09:27:50.112Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="true" count=34
+2026-06-29T09:27:50.158Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="true"
+2026-06-29T09:27:53.291Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="DeviceID.ID = \"000AC2-HG6145D2-FHTT9C84C240\""
+2026-06-29T09:27:53.483Z [INFO] admin@::ffff:192.168.65.1: Query faults; filter="_id < \"000AC2-HG6145D2-FHTT9C84C240:zzzz\" AND _id > \"000AC2-HG6145D2-FHTT9C84C240:\""
+2026-06-29T09:28:02.107Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="true" count=34
+2026-06-29T09:28:02.115Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="true" limit=1 skip=999 sort={"DeviceID.ID":1} projection={"DeviceID.ID":1}
+2026-06-29T09:28:02.137Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="true"
+2026-06-29T09:28:09.761Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="DeviceID.ID = \"B8DD71-F670L-ZTEGC456C7BE\""
+2026-06-29T09:28:09.884Z [INFO] admin@::ffff:192.168.65.1: Query faults; filter="_id < \"B8DD71-F670L-ZTEGC456C7BE:zzzz\" AND _id > \"B8DD71-F670L-ZTEGC456C7BE:\""
+2026-06-29T09:28:31.634Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="true" count=34
+2026-06-29T09:28:32.726Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="true" limit=1 skip=999 sort={"DeviceID.ID":1} projection={"DeviceID.ID":1}
+2026-06-29T09:28:32.746Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="true"
+2026-06-29T09:28:46.167Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform > 1782725106117" count=0
+2026-06-29T09:28:46.190Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782725106117 AND Events.Inform > 1782638626117" count=0
+2026-06-29T09:28:46.197Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782465826117 AND Events.Inform > 1782120226117" count=0
+2026-06-29T09:28:46.228Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782120226117 AND Events.Inform > 1780133026117" count=0
+2026-06-29T09:28:46.244Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782638626117 AND Events.Inform > 1782465826117" count=0
+2026-06-29T09:28:46.250Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"GPON\" OR VirtualParameters.getponmode = \"X_CU_GPON\"" count=34
+2026-06-29T09:28:46.278Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"EPON\" OR VirtualParameters.getponmode = \"X_CU_EPON\"" count=0
+2026-06-29T09:28:46.355Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower > \"-21\" AND VirtualParameters.RXPower < \"-25.99\"" count=17
+2026-06-29T09:28:46.358Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower >= \"-26\" AND VirtualParameters.RXPower <> \"N/A\" AND VirtualParameters.RXPower < \"-50\"" count=2
+2026-06-29T09:28:46.383Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"FiberHome\"" count=25
+2026-06-29T09:28:46.385Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZIONCOM\"" count=0
+2026-06-29T09:28:46.428Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZTE\"" count=5
+2026-06-29T09:28:46.430Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"MikroTik\"" count=0
+2026-06-29T09:28:46.463Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer <> \"MikroTik\" AND DeviceID.Manufacturer <> \"ZTE\" AND DeviceID.Manufacturer <> \"ZIONCOM\" AND DeviceID.Manufacturer <> \"EcomTech Technologies Co., Ltd\" AND DeviceID.Manufacturer <> \"FiberHome\" AND DeviceID.Manufacturer <> \"Huawei Technologies Co., Ltd\"" count=2
+2026-06-29T09:28:46.465Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782638626117" count=0
+2026-06-29T09:28:46.506Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782120226117 AND Events.Registered < 1782638626117" count=0
+2026-06-29T09:28:46.509Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1780133026117 AND Events.Registered < 1782120226117" count=0
+2026-06-29T09:28:46.522Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"Ethernet\" OR VirtualParameters.getponmode = \"\"" count=0
+2026-06-29T09:28:46.527Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1780133026117" count=34
+2026-06-29T09:28:46.540Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower <= \"-21\" OR VirtualParameters.RXPower > \"-50\" AND VirtualParameters.RXPower <> \"N/A\"" count=15
+2026-06-29T09:28:46.602Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"Huawei Technologies Co., Ltd\" OR DeviceID.Manufacturer = \"EcomTech Technologies Co., Ltd\"" count=2
+2026-06-29T09:28:46.616Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"65\" AND VirtualParameters.gettemp < \"70\"" count=0
+2026-06-29T09:28:46.611Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp <= \"45\"" count=22
+2026-06-29T09:28:46.620Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"70\" AND VirtualParameters.gettemp <> \"N/A\"" count=0
+2026-06-29T09:28:46.626Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp > \"45\" AND VirtualParameters.gettemp < \"60\"" count=10
+2026-06-29T09:35:51.493Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform > 1782725531396" count=0
+2026-06-29T09:35:51.528Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782725531396 AND Events.Inform > 1782639051396" count=0
+2026-06-29T09:35:51.548Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782639051396 AND Events.Inform > 1782466251396" count=0
+2026-06-29T09:35:51.563Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1780133451396" count=34
+2026-06-29T09:35:51.566Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"GPON\" OR VirtualParameters.getponmode = \"X_CU_GPON\"" count=34
+2026-06-29T09:35:51.585Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782466251396 AND Events.Inform > 1782120651396" count=0
+2026-06-29T09:35:51.729Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"Ethernet\" OR VirtualParameters.getponmode = \"\"" count=0
+2026-06-29T09:35:51.833Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower >= \"-26\" AND VirtualParameters.RXPower <> \"N/A\" AND VirtualParameters.RXPower < \"-50\"" count=2
+2026-06-29T09:35:51.864Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782120651396 AND Events.Inform > 1780133451396" count=0
+2026-06-29T09:35:51.919Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"Huawei Technologies Co., Ltd\" OR DeviceID.Manufacturer = \"EcomTech Technologies Co., Ltd\"" count=2
+2026-06-29T09:35:51.922Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"FiberHome\"" count=25
+2026-06-29T09:35:51.929Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZIONCOM\"" count=0
+2026-06-29T09:35:51.995Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZTE\"" count=5
+2026-06-29T09:35:51.997Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"MikroTik\"" count=0
+2026-06-29T09:35:52.010Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer <> \"MikroTik\" AND DeviceID.Manufacturer <> \"ZTE\" AND DeviceID.Manufacturer <> \"ZIONCOM\" AND DeviceID.Manufacturer <> \"EcomTech Technologies Co., Ltd\" AND DeviceID.Manufacturer <> \"FiberHome\" AND DeviceID.Manufacturer <> \"Huawei Technologies Co., Ltd\"" count=2
+2026-06-29T09:35:52.045Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"EPON\" OR VirtualParameters.getponmode = \"X_CU_EPON\"" count=0
+2026-06-29T09:35:52.047Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower <= \"-21\" OR VirtualParameters.RXPower > \"-50\" AND VirtualParameters.RXPower <> \"N/A\"" count=15
+2026-06-29T09:35:52.052Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower > \"-21\" AND VirtualParameters.RXPower < \"-25.99\"" count=17
+2026-06-29T09:35:52.092Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782639051396" count=0
+2026-06-29T09:35:52.103Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782120651396 AND Events.Registered < 1782639051396" count=0
+2026-06-29T09:35:52.105Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1780133451396 AND Events.Registered < 1782120651396" count=0
+2026-06-29T09:35:52.132Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"70\" AND VirtualParameters.gettemp <> \"N/A\"" count=0
+2026-06-29T09:35:52.212Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp <= \"45\"" count=22
+2026-06-29T09:35:52.215Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp > \"45\" AND VirtualParameters.gettemp < \"60\"" count=10
+2026-06-29T09:35:52.219Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"65\" AND VirtualParameters.gettemp < \"70\"" count=0
+2026-06-29T09:35:53.321Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="true" limit=1 skip=999 sort={"DeviceID.ID":1} projection={"DeviceID.ID":1}
+2026-06-29T09:35:53.346Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="true" count=34
+2026-06-29T09:35:53.380Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="true"
+2026-06-29T09:35:57.040Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="DeviceID.ID = \"000AC2-HG6145D2-FHTT9C84C240\""
+2026-06-29T09:35:57.240Z [INFO] admin@::ffff:192.168.65.1: Query faults; filter="_id < \"000AC2-HG6145D2-FHTT9C84C240:zzzz\" AND _id > \"000AC2-HG6145D2-FHTT9C84C240:\""
+2026-06-29T09:41:44.719Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform > 1782725884654" count=0
+2026-06-29T09:41:44.730Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782725884654 AND Events.Inform > 1782639404654" count=0
+2026-06-29T09:41:44.836Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782639404654 AND Events.Inform > 1782466604654" count=0
+2026-06-29T09:41:44.852Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1780133804654" count=34
+2026-06-29T09:41:44.858Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"EPON\" OR VirtualParameters.getponmode = \"X_CU_EPON\"" count=0
+2026-06-29T09:41:44.870Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782466604654 AND Events.Inform > 1782121004654" count=0
+2026-06-29T09:41:44.874Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"GPON\" OR VirtualParameters.getponmode = \"X_CU_GPON\"" count=34
+2026-06-29T09:41:44.925Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782121004654 AND Events.Inform > 1780133804654" count=0
+2026-06-29T09:41:44.927Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"Ethernet\" OR VirtualParameters.getponmode = \"\"" count=0
+2026-06-29T09:41:45.011Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"Huawei Technologies Co., Ltd\" OR DeviceID.Manufacturer = \"EcomTech Technologies Co., Ltd\"" count=2
+2026-06-29T09:41:45.013Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower >= \"-26\" AND VirtualParameters.RXPower <> \"N/A\" AND VirtualParameters.RXPower < \"-50\"" count=2
+2026-06-29T09:41:45.066Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"FiberHome\"" count=25
+2026-06-29T09:41:45.069Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZTE\"" count=5
+2026-06-29T09:41:45.073Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"MikroTik\"" count=0
+2026-06-29T09:41:45.132Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower <= \"-21\" OR VirtualParameters.RXPower > \"-50\" AND VirtualParameters.RXPower <> \"N/A\"" count=15
+2026-06-29T09:41:45.140Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer <> \"MikroTik\" AND DeviceID.Manufacturer <> \"ZTE\" AND DeviceID.Manufacturer <> \"ZIONCOM\" AND DeviceID.Manufacturer <> \"EcomTech Technologies Co., Ltd\" AND DeviceID.Manufacturer <> \"FiberHome\" AND DeviceID.Manufacturer <> \"Huawei Technologies Co., Ltd\"" count=2
+2026-06-29T09:41:45.147Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782639404654" count=0
+2026-06-29T09:41:45.174Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower > \"-21\" AND VirtualParameters.RXPower < \"-25.99\"" count=17
+2026-06-29T09:41:45.185Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1780133804654 AND Events.Registered < 1782121004654" count=0
+2026-06-29T09:41:45.203Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"70\" AND VirtualParameters.gettemp <> \"N/A\"" count=0
+2026-06-29T09:41:45.163Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782121004654 AND Events.Registered < 1782639404654" count=0
+2026-06-29T09:41:45.288Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZIONCOM\"" count=0
+2026-06-29T09:41:45.289Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp <= \"45\"" count=22
+2026-06-29T09:41:45.310Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp > \"45\" AND VirtualParameters.gettemp < \"60\"" count=10
+2026-06-29T09:41:45.312Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"65\" AND VirtualParameters.gettemp < \"70\"" count=0
+2026-06-29T09:41:46.312Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1780133806254" count=34
+2026-06-29T09:41:46.315Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782121006254 AND Events.Inform > 1780133806254" count=0
+2026-06-29T09:41:46.340Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782725886254 AND Events.Inform > 1782639406254" count=0
+2026-06-29T09:41:46.343Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform > 1782725886254" count=0
+2026-06-29T09:41:46.351Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"GPON\" OR VirtualParameters.getponmode = \"X_CU_GPON\"" count=34
+2026-06-29T09:41:46.360Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"EPON\" OR VirtualParameters.getponmode = \"X_CU_EPON\"" count=0
+2026-06-29T09:41:46.348Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782466606254 AND Events.Inform > 1782121006254" count=0
+2026-06-29T09:41:46.351Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782639406254 AND Events.Inform > 1782466606254" count=0
+2026-06-29T09:41:46.438Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"Huawei Technologies Co., Ltd\" OR DeviceID.Manufacturer = \"EcomTech Technologies Co., Ltd\"" count=2
+2026-06-29T09:41:46.440Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"FiberHome\"" count=25
+2026-06-29T09:41:46.501Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZTE\"" count=5
+2026-06-29T09:41:46.503Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"MikroTik\"" count=0
+2026-06-29T09:41:46.537Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer <> \"MikroTik\" AND DeviceID.Manufacturer <> \"ZTE\" AND DeviceID.Manufacturer <> \"ZIONCOM\" AND DeviceID.Manufacturer <> \"EcomTech Technologies Co., Ltd\" AND DeviceID.Manufacturer <> \"FiberHome\" AND DeviceID.Manufacturer <> \"Huawei Technologies Co., Ltd\"" count=2
+2026-06-29T09:41:46.538Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782639406254" count=0
+2026-06-29T09:41:46.564Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782121006254 AND Events.Registered < 1782639406254" count=0
+2026-06-29T09:41:46.566Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1780133806254 AND Events.Registered < 1782121006254" count=0
+2026-06-29T09:41:46.634Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp <= \"45\"" count=22
+2026-06-29T09:41:46.635Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp > \"45\" AND VirtualParameters.gettemp < \"60\"" count=10
+2026-06-29T09:41:46.393Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"Ethernet\" OR VirtualParameters.getponmode = \"\"" count=0
+2026-06-29T09:41:46.641Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower <= \"-21\" OR VirtualParameters.RXPower > \"-50\" AND VirtualParameters.RXPower <> \"N/A\"" count=15
+2026-06-29T09:41:46.657Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower > \"-21\" AND VirtualParameters.RXPower < \"-25.99\"" count=17
+2026-06-29T09:41:46.670Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"65\" AND VirtualParameters.gettemp < \"70\"" count=0
+2026-06-29T09:41:46.673Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"70\" AND VirtualParameters.gettemp <> \"N/A\"" count=0
+2026-06-29T09:41:46.662Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZIONCOM\"" count=0
+2026-06-29T09:41:46.665Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower >= \"-26\" AND VirtualParameters.RXPower <> \"N/A\" AND VirtualParameters.RXPower < \"-50\"" count=2
+2026-06-29T09:41:46.693Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782121006392 AND Events.Inform > 1780133806392" count=0
+2026-06-29T09:41:46.701Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1780133806392" count=34
+2026-06-29T09:41:46.738Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"GPON\" OR VirtualParameters.getponmode = \"X_CU_GPON\"" count=34
+2026-06-29T09:41:46.751Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform > 1782725886392" count=0
+2026-06-29T09:41:46.742Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"EPON\" OR VirtualParameters.getponmode = \"X_CU_EPON\"" count=0
+2026-06-29T09:41:46.757Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782725886392 AND Events.Inform > 1782639406392" count=0
+2026-06-29T09:41:46.766Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782639406392 AND Events.Inform > 1782466606392" count=0
+2026-06-29T09:41:46.774Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782466606392 AND Events.Inform > 1782121006392" count=0
+2026-06-29T09:41:47.230Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="true" limit=1 skip=999 sort={"DeviceID.ID":1} projection={"DeviceID.ID":1}
+2026-06-29T09:41:47.242Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="true" count=34
+2026-06-29T09:41:47.266Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="true"
+2026-06-29T09:41:51.797Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1780133811743" count=34
+2026-06-29T09:41:51.821Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"GPON\" OR VirtualParameters.getponmode = \"X_CU_GPON\"" count=34
+2026-06-29T09:41:51.823Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782121011743 AND Events.Inform > 1780133811743" count=0
+2026-06-29T09:41:51.834Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform > 1782725891743" count=0
+2026-06-29T09:41:51.837Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782466611743 AND Events.Inform > 1782121011743" count=0
+2026-06-29T09:41:51.844Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782639411743 AND Events.Inform > 1782466611743" count=0
+2026-06-29T09:41:51.851Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782725891743 AND Events.Inform > 1782639411743" count=0
+2026-06-29T09:41:51.901Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"EPON\" OR VirtualParameters.getponmode = \"X_CU_EPON\"" count=0
+2026-06-29T09:41:51.902Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"Ethernet\" OR VirtualParameters.getponmode = \"\"" count=0
+2026-06-29T09:41:51.926Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"FiberHome\"" count=25
+2026-06-29T09:41:51.928Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZIONCOM\"" count=0
+2026-06-29T09:41:51.967Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZTE\"" count=5
+2026-06-29T09:41:51.968Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"MikroTik\"" count=0
+2026-06-29T09:41:52.051Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer <> \"MikroTik\" AND DeviceID.Manufacturer <> \"ZTE\" AND DeviceID.Manufacturer <> \"ZIONCOM\" AND DeviceID.Manufacturer <> \"EcomTech Technologies Co., Ltd\" AND DeviceID.Manufacturer <> \"FiberHome\" AND DeviceID.Manufacturer <> \"Huawei Technologies Co., Ltd\"" count=2
+2026-06-29T09:41:52.058Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782639411743" count=0
+2026-06-29T09:41:52.084Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782121011743 AND Events.Registered < 1782639411743" count=0
+2026-06-29T09:41:52.087Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1780133811743 AND Events.Registered < 1782121011743" count=0
+2026-06-29T09:41:52.141Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp <= \"45\"" count=22
+2026-06-29T09:41:52.142Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower <= \"-21\" OR VirtualParameters.RXPower > \"-50\" AND VirtualParameters.RXPower <> \"N/A\"" count=15
+2026-06-29T09:41:52.152Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp > \"45\" AND VirtualParameters.gettemp < \"60\"" count=10
+2026-06-29T09:41:52.151Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower > \"-21\" AND VirtualParameters.RXPower < \"-25.99\"" count=17
+2026-06-29T09:41:52.159Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower >= \"-26\" AND VirtualParameters.RXPower <> \"N/A\" AND VirtualParameters.RXPower < \"-50\"" count=2
+2026-06-29T09:41:52.164Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"Huawei Technologies Co., Ltd\" OR DeviceID.Manufacturer = \"EcomTech Technologies Co., Ltd\"" count=2
+2026-06-29T09:41:52.181Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"70\" AND VirtualParameters.gettemp <> \"N/A\"" count=0
+2026-06-29T09:41:52.193Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"65\" AND VirtualParameters.gettemp < \"70\"" count=0
+2026-06-29T09:47:59.781Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782726259660 AND Events.Inform > 1782639779660" count=0
+2026-06-29T09:47:59.795Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform > 1782726259660" count=0
+2026-06-29T09:47:59.871Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1780134179660" count=34
+2026-06-29T09:47:59.877Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"GPON\" OR VirtualParameters.getponmode = \"X_CU_GPON\"" count=34
+2026-06-29T09:47:59.881Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"EPON\" OR VirtualParameters.getponmode = \"X_CU_EPON\"" count=0
+2026-06-29T09:48:00.378Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782121379660 AND Events.Inform > 1780134179660" count=0
+2026-06-29T09:48:00.380Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"Ethernet\" OR VirtualParameters.getponmode = \"\"" count=0
+2026-06-29T09:48:00.390Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower <= \"-21\" OR VirtualParameters.RXPower > \"-50\" AND VirtualParameters.RXPower <> \"N/A\"" count=15
+2026-06-29T09:48:00.395Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782466979660 AND Events.Inform > 1782121379660" count=0
+2026-06-29T09:48:00.687Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower > \"-21\" AND VirtualParameters.RXPower < \"-25.99\"" count=17
+2026-06-29T09:48:00.699Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower >= \"-26\" AND VirtualParameters.RXPower <> \"N/A\" AND VirtualParameters.RXPower < \"-50\"" count=2
+2026-06-29T09:48:00.712Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"Huawei Technologies Co., Ltd\" OR DeviceID.Manufacturer = \"EcomTech Technologies Co., Ltd\"" count=2
+2026-06-29T09:48:00.715Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"FiberHome\"" count=25
+2026-06-29T09:48:00.725Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZIONCOM\"" count=0
+2026-06-29T09:48:00.792Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZTE\"" count=5
+2026-06-29T09:48:00.855Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer <> \"MikroTik\" AND DeviceID.Manufacturer <> \"ZTE\" AND DeviceID.Manufacturer <> \"ZIONCOM\" AND DeviceID.Manufacturer <> \"EcomTech Technologies Co., Ltd\" AND DeviceID.Manufacturer <> \"FiberHome\" AND DeviceID.Manufacturer <> \"Huawei Technologies Co., Ltd\"" count=2
+2026-06-29T09:48:00.856Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"MikroTik\"" count=0
+2026-06-29T09:48:00.882Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782639779660" count=0
+2026-06-29T09:48:00.895Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1780134179660 AND Events.Registered < 1782121379660" count=0
+2026-06-29T09:48:00.950Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782121379660 AND Events.Registered < 1782639779660" count=0
+2026-06-29T09:48:00.970Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp <= \"45\"" count=22
+2026-06-29T09:48:00.973Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp > \"45\" AND VirtualParameters.gettemp < \"60\"" count=10
+2026-06-29T09:48:01.014Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"70\" AND VirtualParameters.gettemp <> \"N/A\"" count=0
+2026-06-29T09:48:01.017Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"65\" AND VirtualParameters.gettemp < \"70\"" count=0
+2026-06-29T09:48:02.388Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782639779660 AND Events.Inform > 1782466979660" count=0
+2026-06-29T09:48:09.814Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="true" count=34
+2026-06-29T09:48:09.822Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="true" limit=1 skip=999 sort={"DeviceID.ID":1} projection={"DeviceID.ID":1}
+2026-06-29T09:48:09.860Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="true"
+2026-06-29T09:48:12.583Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="DeviceID.ID = \"000AC2-HG6145D2-FHTT9C84C240\""
+2026-06-29T09:48:12.762Z [INFO] admin@::ffff:192.168.65.1: Query faults; filter="_id < \"000AC2-HG6145D2-FHTT9C84C240:zzzz\" AND _id > \"000AC2-HG6145D2-FHTT9C84C240:\""
+2026-06-29T09:48:15.520Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="true" limit=1 skip=999 sort={"DeviceID.ID":1} projection={"DeviceID.ID":1}
+2026-06-29T09:48:15.526Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="true" count=34
+2026-06-29T09:48:15.548Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="true"
+2026-06-29T09:48:16.479Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform > 1782726276403" count=0
+2026-06-29T09:48:16.515Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782726276403 AND Events.Inform > 1782639796403" count=0
+2026-06-29T09:48:16.535Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782639796403 AND Events.Inform > 1782466996403" count=0
+2026-06-29T09:48:16.539Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1780134196403" count=34
+2026-06-29T09:48:16.573Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"GPON\" OR VirtualParameters.getponmode = \"X_CU_GPON\"" count=34
+2026-06-29T09:48:16.622Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782466996403 AND Events.Inform > 1782121396403" count=0
+2026-06-29T09:48:16.632Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"EPON\" OR VirtualParameters.getponmode = \"X_CU_EPON\"" count=0
+2026-06-29T09:48:16.640Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782121396403 AND Events.Inform > 1780134196403" count=0
+2026-06-29T09:48:16.753Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower > \"-21\" AND VirtualParameters.RXPower < \"-25.99\"" count=17
+2026-06-29T09:48:16.787Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"Huawei Technologies Co., Ltd\" OR DeviceID.Manufacturer = \"EcomTech Technologies Co., Ltd\"" count=2
+2026-06-29T09:48:16.853Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"FiberHome\"" count=25
+2026-06-29T09:48:16.866Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZIONCOM\"" count=0
+2026-06-29T09:48:16.926Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"Ethernet\" OR VirtualParameters.getponmode = \"\"" count=0
+2026-06-29T09:48:16.931Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower <= \"-21\" OR VirtualParameters.RXPower > \"-50\" AND VirtualParameters.RXPower <> \"N/A\"" count=15
+2026-06-29T09:48:16.956Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZTE\"" count=5
+2026-06-29T09:48:16.962Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"MikroTik\"" count=0
+2026-06-29T09:48:17.044Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower >= \"-26\" AND VirtualParameters.RXPower <> \"N/A\" AND VirtualParameters.RXPower < \"-50\"" count=2
+2026-06-29T09:48:17.065Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782121396403 AND Events.Registered < 1782639796403" count=0
+2026-06-29T09:48:17.059Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer <> \"MikroTik\" AND DeviceID.Manufacturer <> \"ZTE\" AND DeviceID.Manufacturer <> \"ZIONCOM\" AND DeviceID.Manufacturer <> \"EcomTech Technologies Co., Ltd\" AND DeviceID.Manufacturer <> \"FiberHome\" AND DeviceID.Manufacturer <> \"Huawei Technologies Co., Ltd\"" count=2
+2026-06-29T09:48:17.066Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782639796403" count=0
+2026-06-29T09:48:17.072Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1780134196403 AND Events.Registered < 1782121396403" count=0
+2026-06-29T09:48:17.159Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp <= \"45\"" count=22
+2026-06-29T09:48:17.162Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp > \"45\" AND VirtualParameters.gettemp < \"60\"" count=10
+2026-06-29T09:48:17.165Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"70\" AND VirtualParameters.gettemp <> \"N/A\"" count=0
+2026-06-29T09:48:17.180Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"65\" AND VirtualParameters.gettemp < \"70\"" count=0
+2026-06-29T09:53:08.761Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform > 1782726568653" count=0
+2026-06-29T09:53:08.772Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782726568653 AND Events.Inform > 1782640088653" count=0
+2026-06-29T09:53:08.828Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782640088653 AND Events.Inform > 1782467288653" count=0
+2026-06-29T09:53:08.875Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782467288653 AND Events.Inform > 1782121688653" count=0
+2026-06-29T09:53:08.879Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"EPON\" OR VirtualParameters.getponmode = \"X_CU_EPON\"" count=0
+2026-06-29T09:53:08.869Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782121688653 AND Events.Inform > 1780134488653" count=0
+2026-06-29T09:53:08.874Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"GPON\" OR VirtualParameters.getponmode = \"X_CU_GPON\"" count=34
+2026-06-29T09:53:08.918Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1780134488653" count=34
+2026-06-29T09:53:08.921Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"Ethernet\" OR VirtualParameters.getponmode = \"\"" count=0
+2026-06-29T09:53:09.084Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower > \"-21\" AND VirtualParameters.RXPower < \"-25.99\"" count=17
+2026-06-29T09:53:09.089Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower >= \"-26\" AND VirtualParameters.RXPower <> \"N/A\" AND VirtualParameters.RXPower < \"-50\"" count=2
+2026-06-29T09:53:09.125Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZTE\"" count=5
+2026-06-29T09:53:09.131Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"MikroTik\"" count=0
+2026-06-29T09:53:09.207Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer <> \"MikroTik\" AND DeviceID.Manufacturer <> \"ZTE\" AND DeviceID.Manufacturer <> \"ZIONCOM\" AND DeviceID.Manufacturer <> \"EcomTech Technologies Co., Ltd\" AND DeviceID.Manufacturer <> \"FiberHome\" AND DeviceID.Manufacturer <> \"Huawei Technologies Co., Ltd\"" count=2
+2026-06-29T09:53:09.210Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782640088653" count=0
+2026-06-29T09:53:09.244Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782121688653 AND Events.Registered < 1782640088653" count=0
+2026-06-29T09:53:09.247Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1780134488653 AND Events.Registered < 1782121688653" count=0
+2026-06-29T09:53:09.348Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp <= \"45\"" count=22
+2026-06-29T09:53:09.358Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp > \"45\" AND VirtualParameters.gettemp < \"60\"" count=10
+2026-06-29T09:53:09.356Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"Huawei Technologies Co., Ltd\" OR DeviceID.Manufacturer = \"EcomTech Technologies Co., Ltd\"" count=2
+2026-06-29T09:53:09.367Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower <= \"-21\" OR VirtualParameters.RXPower > \"-50\" AND VirtualParameters.RXPower <> \"N/A\"" count=15
+2026-06-29T09:53:09.443Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"65\" AND VirtualParameters.gettemp < \"70\"" count=0
+2026-06-29T09:53:09.435Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZIONCOM\"" count=0
+2026-06-29T09:53:09.438Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"FiberHome\"" count=25
+2026-06-29T09:53:09.449Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"70\" AND VirtualParameters.gettemp <> \"N/A\"" count=0
+2026-06-29T09:53:11.755Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="true" count=34
+2026-06-29T09:53:11.757Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="true" limit=1 skip=999 sort={"DeviceID.ID":1} projection={"DeviceID.ID":1}
+2026-06-29T09:53:11.795Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="true"
+2026-06-29T09:53:15.821Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="DeviceID.ID = \"000AC2-HG6145D2-FHTT9C84C240\""
+2026-06-29T09:53:16.029Z [INFO] admin@::ffff:192.168.65.1: Query faults; filter="_id < \"000AC2-HG6145D2-FHTT9C84C240:zzzz\" AND _id > \"000AC2-HG6145D2-FHTT9C84C240:\""
+2026-06-29T09:53:17.914Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1780134497801" count=34
+2026-06-29T09:53:17.917Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform > 1782726577801" count=0
+2026-06-29T09:53:17.941Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782640097801 AND Events.Inform > 1782467297801" count=0
+2026-06-29T09:53:17.960Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"EPON\" OR VirtualParameters.getponmode = \"X_CU_EPON\"" count=0
+2026-06-29T09:53:17.974Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782121697801 AND Events.Inform > 1780134497801" count=0
+2026-06-29T09:53:17.997Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"GPON\" OR VirtualParameters.getponmode = \"X_CU_GPON\"" count=34
+2026-06-29T09:53:18.007Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"Ethernet\" OR VirtualParameters.getponmode = \"\"" count=0
+2026-06-29T09:53:18.068Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower > \"-21\" AND VirtualParameters.RXPower < \"-25.99\"" count=17
+2026-06-29T09:53:18.114Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower >= \"-26\" AND VirtualParameters.RXPower <> \"N/A\" AND VirtualParameters.RXPower < \"-50\"" count=2
+2026-06-29T09:53:18.121Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782726577801 AND Events.Inform > 1782640097801" count=0
+2026-06-29T09:53:18.133Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"FiberHome\"" count=25
+2026-06-29T09:53:18.152Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZIONCOM\"" count=0
+2026-06-29T09:53:18.182Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower <= \"-21\" OR VirtualParameters.RXPower > \"-50\" AND VirtualParameters.RXPower <> \"N/A\"" count=15
+2026-06-29T09:53:18.199Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782467297801 AND Events.Inform > 1782121697801" count=0
+2026-06-29T09:53:18.201Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"Huawei Technologies Co., Ltd\" OR DeviceID.Manufacturer = \"EcomTech Technologies Co., Ltd\"" count=2
+2026-06-29T09:53:18.165Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"MikroTik\"" count=0
+2026-06-29T09:53:18.166Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZTE\"" count=5
+2026-06-29T09:53:18.233Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer <> \"MikroTik\" AND DeviceID.Manufacturer <> \"ZTE\" AND DeviceID.Manufacturer <> \"ZIONCOM\" AND DeviceID.Manufacturer <> \"EcomTech Technologies Co., Ltd\" AND DeviceID.Manufacturer <> \"FiberHome\" AND DeviceID.Manufacturer <> \"Huawei Technologies Co., Ltd\"" count=2
+2026-06-29T09:53:18.238Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782640097801" count=0
+2026-06-29T09:53:18.240Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782121697801 AND Events.Registered < 1782640097801" count=0
+2026-06-29T09:53:18.279Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"65\" AND VirtualParameters.gettemp < \"70\"" count=0
+2026-06-29T09:53:18.283Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"70\" AND VirtualParameters.gettemp <> \"N/A\"" count=0
+2026-06-29T09:53:18.320Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1780134497801 AND Events.Registered < 1782121697801" count=0
+2026-06-29T09:53:18.323Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp <= \"45\"" count=22
+2026-06-29T09:53:18.327Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp > \"45\" AND VirtualParameters.gettemp < \"60\"" count=10
+2026-06-29T09:53:19.090Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="true" limit=1 skip=999 sort={"DeviceID.ID":1} projection={"DeviceID.ID":1}
+2026-06-29T09:53:19.103Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="true" count=34
+2026-06-29T09:53:19.125Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="true"
+2026-06-29T09:53:19.956Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782640099853 AND Events.Inform > 1782467299853" count=0
+2026-06-29T09:53:19.959Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782467299853 AND Events.Inform > 1782121699853" count=0
+2026-06-29T09:53:19.965Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782121699853 AND Events.Inform > 1780134499853" count=0
+2026-06-29T09:53:20.020Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform > 1782726579853" count=0
+2026-06-29T09:53:20.050Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1780134499853" count=34
+2026-06-29T09:53:20.054Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"GPON\" OR VirtualParameters.getponmode = \"X_CU_GPON\"" count=34
+2026-06-29T09:53:20.059Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"EPON\" OR VirtualParameters.getponmode = \"X_CU_EPON\"" count=0
+2026-06-29T09:53:20.079Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782726579853 AND Events.Inform > 1782640099853" count=0
+2026-06-29T09:53:20.162Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"Ethernet\" OR VirtualParameters.getponmode = \"\"" count=0
+2026-06-29T09:53:20.165Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"Huawei Technologies Co., Ltd\" OR DeviceID.Manufacturer = \"EcomTech Technologies Co., Ltd\"" count=2
+2026-06-29T09:53:20.203Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"FiberHome\"" count=25
+2026-06-29T09:53:20.232Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZIONCOM\"" count=0
+2026-06-29T09:53:20.292Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZTE\"" count=5
+2026-06-29T09:53:20.294Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"MikroTik\"" count=0
+2026-06-29T09:53:20.364Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower <= \"-21\" OR VirtualParameters.RXPower > \"-50\" AND VirtualParameters.RXPower <> \"N/A\"" count=15
+2026-06-29T09:53:20.369Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower > \"-21\" AND VirtualParameters.RXPower < \"-25.99\"" count=17
+2026-06-29T09:53:20.384Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer <> \"MikroTik\" AND DeviceID.Manufacturer <> \"ZTE\" AND DeviceID.Manufacturer <> \"ZIONCOM\" AND DeviceID.Manufacturer <> \"EcomTech Technologies Co., Ltd\" AND DeviceID.Manufacturer <> \"FiberHome\" AND DeviceID.Manufacturer <> \"Huawei Technologies Co., Ltd\"" count=2
+2026-06-29T09:53:20.395Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782640099853" count=0
+2026-06-29T09:53:20.376Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower >= \"-26\" AND VirtualParameters.RXPower <> \"N/A\" AND VirtualParameters.RXPower < \"-50\"" count=2
+2026-06-29T09:53:20.466Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782121699853 AND Events.Registered < 1782640099853" count=0
+2026-06-29T09:53:20.480Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1780134499853 AND Events.Registered < 1782121699853" count=0
+2026-06-29T09:53:20.486Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp <= \"45\"" count=22
+2026-06-29T09:53:20.492Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp > \"45\" AND VirtualParameters.gettemp < \"60\"" count=10
+2026-06-29T09:53:20.504Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"70\" AND VirtualParameters.gettemp <> \"N/A\"" count=0
+2026-06-29T09:53:20.494Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"65\" AND VirtualParameters.gettemp < \"70\"" count=0
+2026-06-29T09:53:20.734Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="true" limit=1 skip=999 sort={"DeviceID.ID":1} projection={"DeviceID.ID":1}
+2026-06-29T09:53:20.736Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="true" count=34
+2026-06-29T09:53:20.844Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="true"
+2026-06-29T09:53:21.604Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform > 1782726581504" count=0
+2026-06-29T09:53:21.606Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782726581504 AND Events.Inform > 1782640101504" count=0
+2026-06-29T09:53:21.609Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782640101504 AND Events.Inform > 1782467301504" count=0
+2026-06-29T09:53:21.653Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1780134501504" count=34
+2026-06-29T09:53:21.656Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"GPON\" OR VirtualParameters.getponmode = \"X_CU_GPON\"" count=34
+2026-06-29T09:53:21.659Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"EPON\" OR VirtualParameters.getponmode = \"X_CU_EPON\"" count=0
+2026-06-29T09:53:21.672Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782467301504 AND Events.Inform > 1782121701504" count=0
+2026-06-29T09:53:21.695Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782121701504 AND Events.Inform > 1780134501504" count=0
+2026-06-29T09:53:21.769Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower >= \"-26\" AND VirtualParameters.RXPower <> \"N/A\" AND VirtualParameters.RXPower < \"-50\"" count=2
+2026-06-29T09:53:21.772Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"Huawei Technologies Co., Ltd\" OR DeviceID.Manufacturer = \"EcomTech Technologies Co., Ltd\"" count=2
+2026-06-29T09:53:21.843Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"FiberHome\"" count=25
+2026-06-29T09:53:21.848Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZIONCOM\"" count=0
+2026-06-29T09:53:21.883Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZTE\"" count=5
+2026-06-29T09:53:21.899Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"MikroTik\"" count=0
+2026-06-29T09:53:21.970Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer <> \"MikroTik\" AND DeviceID.Manufacturer <> \"ZTE\" AND DeviceID.Manufacturer <> \"ZIONCOM\" AND DeviceID.Manufacturer <> \"EcomTech Technologies Co., Ltd\" AND DeviceID.Manufacturer <> \"FiberHome\" AND DeviceID.Manufacturer <> \"Huawei Technologies Co., Ltd\"" count=2
+2026-06-29T09:53:21.994Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"Ethernet\" OR VirtualParameters.getponmode = \"\"" count=0
+2026-06-29T09:53:22.017Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower <= \"-21\" OR VirtualParameters.RXPower > \"-50\" AND VirtualParameters.RXPower <> \"N/A\"" count=15
+2026-06-29T09:53:22.018Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower > \"-21\" AND VirtualParameters.RXPower < \"-25.99\"" count=17
+2026-06-29T09:53:21.988Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782640101504" count=0
+2026-06-29T09:53:22.125Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp <= \"45\"" count=22
+2026-06-29T09:53:22.127Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp > \"45\" AND VirtualParameters.gettemp < \"60\"" count=10
+2026-06-29T09:53:22.131Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"65\" AND VirtualParameters.gettemp < \"70\"" count=0
+2026-06-29T09:53:22.141Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782121701504 AND Events.Registered < 1782640101504" count=0
+2026-06-29T09:53:22.147Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"70\" AND VirtualParameters.gettemp <> \"N/A\"" count=0
+2026-06-29T09:53:22.144Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1780134501504 AND Events.Registered < 1782121701504" count=0
+2026-06-29T09:55:39.883Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform > 1782726719809" count=0
+2026-06-29T09:55:39.896Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782726719809 AND Events.Inform > 1782640239809" count=0
+2026-06-29T09:55:39.928Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1780134639809" count=34
+2026-06-29T09:55:39.957Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782121839809 AND Events.Inform > 1780134639809" count=0
+2026-06-29T09:55:39.960Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"GPON\" OR VirtualParameters.getponmode = \"X_CU_GPON\"" count=34
+2026-06-29T09:55:39.986Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782640239809 AND Events.Inform > 1782467439809" count=0
+2026-06-29T09:55:39.990Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"EPON\" OR VirtualParameters.getponmode = \"X_CU_EPON\"" count=0
+2026-06-29T09:55:39.987Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782467439809 AND Events.Inform > 1782121839809" count=0
+2026-06-29T09:55:39.993Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"Ethernet\" OR VirtualParameters.getponmode = \"\"" count=0
+2026-06-29T09:55:40.110Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower >= \"-26\" AND VirtualParameters.RXPower <> \"N/A\" AND VirtualParameters.RXPower < \"-50\"" count=2
+2026-06-29T09:55:40.138Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"FiberHome\"" count=25
+2026-06-29T09:55:40.177Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZTE\"" count=5
+2026-06-29T09:55:40.193Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"MikroTik\"" count=0
+2026-06-29T09:55:40.245Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer <> \"MikroTik\" AND DeviceID.Manufacturer <> \"ZTE\" AND DeviceID.Manufacturer <> \"ZIONCOM\" AND DeviceID.Manufacturer <> \"EcomTech Technologies Co., Ltd\" AND DeviceID.Manufacturer <> \"FiberHome\" AND DeviceID.Manufacturer <> \"Huawei Technologies Co., Ltd\"" count=2
+2026-06-29T09:55:40.260Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782640239809" count=0
+2026-06-29T09:55:40.273Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782121839809 AND Events.Registered < 1782640239809" count=0
+2026-06-29T09:55:40.386Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower <= \"-21\" OR VirtualParameters.RXPower > \"-50\" AND VirtualParameters.RXPower <> \"N/A\"" count=15
+2026-06-29T09:55:40.431Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower > \"-21\" AND VirtualParameters.RXPower < \"-25.99\"" count=17
+2026-06-29T09:55:40.446Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"Huawei Technologies Co., Ltd\" OR DeviceID.Manufacturer = \"EcomTech Technologies Co., Ltd\"" count=2
+2026-06-29T09:55:40.506Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"65\" AND VirtualParameters.gettemp < \"70\"" count=0
+2026-06-29T09:55:40.509Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZIONCOM\"" count=0
+2026-06-29T09:55:40.534Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"70\" AND VirtualParameters.gettemp <> \"N/A\"" count=0
+2026-06-29T09:55:40.291Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1780134639809 AND Events.Registered < 1782121839809" count=0
+2026-06-29T09:55:40.527Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp <= \"45\"" count=22
+2026-06-29T09:55:40.564Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp > \"45\" AND VirtualParameters.gettemp < \"60\"" count=10
+2026-06-29T09:55:42.358Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="true" limit=1 skip=999 sort={"DeviceID.ID":1} projection={"DeviceID.ID":1}
+2026-06-29T09:55:42.361Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="true" count=34
+2026-06-29T09:55:42.394Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="true"
+2026-06-29T09:55:43.265Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform > 1782726723136" count=0
+2026-06-29T09:55:43.268Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782726723136 AND Events.Inform > 1782640243136" count=0
+2026-06-29T09:55:43.330Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782121843136 AND Events.Inform > 1780134643136" count=0
+2026-06-29T09:55:43.340Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1780134643136" count=34
+2026-06-29T09:55:43.387Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"EPON\" OR VirtualParameters.getponmode = \"X_CU_EPON\"" count=0
+2026-06-29T09:55:43.390Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"Ethernet\" OR VirtualParameters.getponmode = \"\"" count=0
+2026-06-29T09:55:43.476Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782640243136 AND Events.Inform > 1782467443136" count=0
+2026-06-29T09:55:43.560Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782467443136 AND Events.Inform > 1782121843136" count=0
+2026-06-29T09:55:43.572Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"GPON\" OR VirtualParameters.getponmode = \"X_CU_GPON\"" count=34
+2026-06-29T09:55:43.799Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower <= \"-21\" OR VirtualParameters.RXPower > \"-50\" AND VirtualParameters.RXPower <> \"N/A\"" count=15
+2026-06-29T09:55:43.801Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower > \"-21\" AND VirtualParameters.RXPower < \"-25.99\"" count=17
+2026-06-29T09:55:43.811Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower >= \"-26\" AND VirtualParameters.RXPower <> \"N/A\" AND VirtualParameters.RXPower < \"-50\"" count=2
+2026-06-29T09:55:43.814Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"Huawei Technologies Co., Ltd\" OR DeviceID.Manufacturer = \"EcomTech Technologies Co., Ltd\"" count=2
+2026-06-29T09:55:43.842Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"FiberHome\"" count=25
+2026-06-29T09:55:43.885Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZIONCOM\"" count=0
+2026-06-29T09:55:43.892Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZTE\"" count=5
+2026-06-29T09:55:43.920Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782121843136 AND Events.Registered < 1782640243136" count=0
+2026-06-29T09:55:43.923Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1780134643136 AND Events.Registered < 1782121843136" count=0
+2026-06-29T09:55:43.951Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"MikroTik\"" count=0
+2026-06-29T09:55:43.952Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer <> \"MikroTik\" AND DeviceID.Manufacturer <> \"ZTE\" AND DeviceID.Manufacturer <> \"ZIONCOM\" AND DeviceID.Manufacturer <> \"EcomTech Technologies Co., Ltd\" AND DeviceID.Manufacturer <> \"FiberHome\" AND DeviceID.Manufacturer <> \"Huawei Technologies Co., Ltd\"" count=2
+2026-06-29T09:55:43.983Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782640243136" count=0
+2026-06-29T09:55:44.026Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp <= \"45\"" count=22
+2026-06-29T09:55:44.028Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp > \"45\" AND VirtualParameters.gettemp < \"60\"" count=10
+2026-06-29T09:55:44.054Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"65\" AND VirtualParameters.gettemp < \"70\"" count=0
+2026-06-29T09:55:44.076Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"70\" AND VirtualParameters.gettemp <> \"N/A\"" count=0
+2026-06-29T09:55:44.375Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="true" limit=1 skip=999 sort={"DeviceID.ID":1} projection={"DeviceID.ID":1}
+2026-06-29T09:55:44.381Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="true" count=34
+2026-06-29T09:55:44.492Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="true"
+2026-06-29T09:55:47.098Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="DeviceID.ID = \"000AC2-HG6145D2-FHTT9C84C240\""
+2026-06-29T09:55:47.289Z [INFO] admin@::ffff:192.168.65.1: Query faults; filter="_id < \"000AC2-HG6145D2-FHTT9C84C240:zzzz\" AND _id > \"000AC2-HG6145D2-FHTT9C84C240:\""
+2026-06-29T09:57:47.970Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="DeviceID.ID = \"000AC2-HG6145D2-FHTT9C84C240\""
+2026-06-29T09:57:48.263Z [INFO] admin@::ffff:192.168.65.1: Query faults; filter="_id < \"000AC2-HG6145D2-FHTT9C84C240:zzzz\" AND _id > \"000AC2-HG6145D2-FHTT9C84C240:\""
+2026-06-29T09:57:50.203Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="DeviceID.ID = \"000AC2-HG6145D2-FHTT9C84C240\""
+2026-06-29T09:57:50.479Z [INFO] admin@::ffff:192.168.65.1: Query faults; filter="_id < \"000AC2-HG6145D2-FHTT9C84C240:zzzz\" AND _id > \"000AC2-HG6145D2-FHTT9C84C240:\""
+2026-06-29T09:57:51.182Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="DeviceID.ID = \"000AC2-HG6145D2-FHTT9C84C240\""
+2026-06-29T09:57:51.419Z [INFO] admin@::ffff:192.168.65.1: Query faults; filter="_id < \"000AC2-HG6145D2-FHTT9C84C240:zzzz\" AND _id > \"000AC2-HG6145D2-FHTT9C84C240:\""
+2026-06-29T09:57:52.819Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="DeviceID.ID = \"000AC2-HG6145D2-FHTT9C84C240\""
+2026-06-29T09:57:52.824Z [INFO] admin@::ffff:192.168.65.1: Query faults; filter="_id < \"000AC2-HG6145D2-FHTT9C84C240:zzzz\" AND _id > \"000AC2-HG6145D2-FHTT9C84C240:\""
+2026-06-29T09:58:00.115Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="DeviceID.ID = \"000AC2-HG6145D2-FHTT9C84C240\""
+2026-06-29T09:58:00.118Z [INFO] admin@::ffff:192.168.65.1: Query faults; filter="_id < \"000AC2-HG6145D2-FHTT9C84C240:zzzz\" AND _id > \"000AC2-HG6145D2-FHTT9C84C240:\""
+2026-06-29T09:58:56.499Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="DeviceID.ID = \"000AC2-HG6145D2-FHTT9C84C240\""
+2026-06-29T09:58:56.876Z [INFO] admin@::ffff:192.168.65.1: Query faults; filter="_id < \"000AC2-HG6145D2-FHTT9C84C240:zzzz\" AND _id > \"000AC2-HG6145D2-FHTT9C84C240:\""
+2026-06-29T09:58:58.880Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="DeviceID.ID = \"000AC2-HG6145D2-FHTT9C84C240\""
+2026-06-29T09:58:58.886Z [INFO] admin@::ffff:192.168.65.1: Query faults; filter="_id < \"000AC2-HG6145D2-FHTT9C84C240:zzzz\" AND _id > \"000AC2-HG6145D2-FHTT9C84C240:\""
+2026-06-29T09:59:00.824Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform > 1782726920746" count=0
+2026-06-29T09:59:00.835Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782726920746 AND Events.Inform > 1782640440746" count=0
+2026-06-29T09:59:00.841Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782122040746 AND Events.Inform > 1780134840746" count=0
+2026-06-29T09:59:00.866Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782467640746 AND Events.Inform > 1782122040746" count=0
+2026-06-29T09:59:00.873Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1780134840746" count=34
+2026-06-29T09:59:00.875Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"GPON\" OR VirtualParameters.getponmode = \"X_CU_GPON\"" count=34
+2026-06-29T09:59:00.946Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"EPON\" OR VirtualParameters.getponmode = \"X_CU_EPON\"" count=0
+2026-06-29T09:59:00.990Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower > \"-21\" AND VirtualParameters.RXPower < \"-25.99\"" count=17
+2026-06-29T09:59:00.999Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower >= \"-26\" AND VirtualParameters.RXPower <> \"N/A\" AND VirtualParameters.RXPower < \"-50\"" count=2
+2026-06-29T09:59:01.056Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"FiberHome\"" count=25
+2026-06-29T09:59:01.059Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZIONCOM\"" count=0
+2026-06-29T09:59:01.081Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZTE\"" count=5
+2026-06-29T09:59:01.083Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"MikroTik\"" count=0
+2026-06-29T09:59:01.143Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer <> \"MikroTik\" AND DeviceID.Manufacturer <> \"ZTE\" AND DeviceID.Manufacturer <> \"ZIONCOM\" AND DeviceID.Manufacturer <> \"EcomTech Technologies Co., Ltd\" AND DeviceID.Manufacturer <> \"FiberHome\" AND DeviceID.Manufacturer <> \"Huawei Technologies Co., Ltd\"" count=2
+2026-06-29T09:59:01.149Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782640440746" count=0
+2026-06-29T09:59:01.185Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782122040746 AND Events.Registered < 1782640440746" count=0
+2026-06-29T09:59:01.191Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1780134840746 AND Events.Registered < 1782122040746" count=0
+2026-06-29T09:59:01.302Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"Ethernet\" OR VirtualParameters.getponmode = \"\"" count=0
+2026-06-29T09:59:01.306Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782640440746 AND Events.Inform > 1782467640746" count=0
+2026-06-29T09:59:01.309Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower <= \"-21\" OR VirtualParameters.RXPower > \"-50\" AND VirtualParameters.RXPower <> \"N/A\"" count=15
+2026-06-29T09:59:01.340Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp <= \"45\"" count=22
+2026-06-29T09:59:01.347Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp > \"45\" AND VirtualParameters.gettemp < \"60\"" count=10
+2026-06-29T09:59:01.408Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"Huawei Technologies Co., Ltd\" OR DeviceID.Manufacturer = \"EcomTech Technologies Co., Ltd\"" count=2
+2026-06-29T09:59:01.437Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"65\" AND VirtualParameters.gettemp < \"70\"" count=0
+2026-06-29T09:59:01.439Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"70\" AND VirtualParameters.gettemp <> \"N/A\"" count=0
+2026-06-29T09:59:02.305Z [INFO] admin@::ffff:192.168.65.1: Query faults; filter="true" limit=1 skip=999 sort={"_id":1} projection={"_id":1}
+2026-06-29T09:59:02.316Z [INFO] admin@::ffff:192.168.65.1: Count faults; filter="true" count=1
+2026-06-29T09:59:02.334Z [INFO] admin@::ffff:192.168.65.1: Query faults; filter="true"
+2026-06-29T09:59:03.148Z [INFO] admin@::ffff:192.168.65.1: Query presets; filter="true" limit=1 skip=999 sort={"_id":1} projection={"_id":1}
+2026-06-29T09:59:03.153Z [INFO] admin@::ffff:192.168.65.1: Count presets; filter="true" count=3
+2026-06-29T09:59:03.170Z [INFO] admin@::ffff:192.168.65.1: Query presets; filter="true"
+2026-06-29T09:59:03.177Z [INFO] admin@::ffff:192.168.65.1: Query provisions; filter="true"
+2026-06-29T09:59:04.426Z [INFO] admin@::ffff:192.168.65.1: Query faults; filter="true" limit=1 skip=999 sort={"_id":1} projection={"_id":1}
+2026-06-29T09:59:04.446Z [INFO] admin@::ffff:192.168.65.1: Count faults; filter="true" count=1
+2026-06-29T09:59:04.459Z [INFO] admin@::ffff:192.168.65.1: Query faults; filter="true"
+2026-06-29T09:59:05.131Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="true" limit=1 skip=999 sort={"DeviceID.ID":1} projection={"DeviceID.ID":1}
+2026-06-29T09:59:05.155Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="true" count=34
+2026-06-29T09:59:05.165Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="true"
+2026-06-29T09:59:06.926Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782122046737 AND Events.Inform > 1780134846737" count=0
+2026-06-29T09:59:06.931Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782467646737 AND Events.Inform > 1782122046737" count=0
+2026-06-29T09:59:06.960Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1780134846737" count=34
+2026-06-29T09:59:06.961Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782640446737 AND Events.Inform > 1782467646737" count=0
+2026-06-29T09:59:06.963Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782726926737 AND Events.Inform > 1782640446737" count=0
+2026-06-29T09:59:06.978Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform > 1782726926737" count=0
+2026-06-29T09:59:06.980Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"GPON\" OR VirtualParameters.getponmode = \"X_CU_GPON\"" count=34
+2026-06-29T09:59:06.988Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"EPON\" OR VirtualParameters.getponmode = \"X_CU_EPON\"" count=0
+2026-06-29T09:59:07.026Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"Huawei Technologies Co., Ltd\" OR DeviceID.Manufacturer = \"EcomTech Technologies Co., Ltd\"" count=2
+2026-06-29T09:59:07.028Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"FiberHome\"" count=25
+2026-06-29T09:59:07.082Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZIONCOM\"" count=0
+2026-06-29T09:59:07.089Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZTE\"" count=5
+2026-06-29T09:59:07.164Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"MikroTik\"" count=0
+2026-06-29T09:59:07.167Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer <> \"MikroTik\" AND DeviceID.Manufacturer <> \"ZTE\" AND DeviceID.Manufacturer <> \"ZIONCOM\" AND DeviceID.Manufacturer <> \"EcomTech Technologies Co., Ltd\" AND DeviceID.Manufacturer <> \"FiberHome\" AND DeviceID.Manufacturer <> \"Huawei Technologies Co., Ltd\"" count=2
+2026-06-29T09:59:07.193Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782640446737" count=0
+2026-06-29T09:59:07.195Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782122046737 AND Events.Registered < 1782640446737" count=0
+2026-06-29T09:59:07.212Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"Ethernet\" OR VirtualParameters.getponmode = \"\"" count=0
+2026-06-29T09:59:07.260Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower <= \"-21\" OR VirtualParameters.RXPower > \"-50\" AND VirtualParameters.RXPower <> \"N/A\"" count=15
+2026-06-29T09:59:07.262Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower > \"-21\" AND VirtualParameters.RXPower < \"-25.99\"" count=17
+2026-06-29T09:59:07.271Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower >= \"-26\" AND VirtualParameters.RXPower <> \"N/A\" AND VirtualParameters.RXPower < \"-50\"" count=2
+2026-06-29T09:59:07.292Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1780134846737 AND Events.Registered < 1782122046737" count=0
+2026-06-29T09:59:07.295Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp <= \"45\"" count=22
+2026-06-29T09:59:07.338Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="true" limit=1 skip=999 sort={"DeviceID.ID":1} projection={"DeviceID.ID":1}
+2026-06-29T09:59:07.361Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="true" count=34
+2026-06-29T09:59:07.366Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp > \"45\" AND VirtualParameters.gettemp < \"60\"" count=10
+2026-06-29T09:59:07.370Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"65\" AND VirtualParameters.gettemp < \"70\"" count=0
+2026-06-29T09:59:07.374Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"70\" AND VirtualParameters.gettemp <> \"N/A\"" count=0
+2026-06-29T09:59:07.389Z [INFO] admin@::ffff:192.168.65.1: Query devices; filter="true"
+2026-06-29T09:59:08.248Z [INFO] admin@::ffff:192.168.65.1: Count faults; filter="true" count=1
+2026-06-29T09:59:08.248Z [INFO] admin@::ffff:192.168.65.1: Query faults; filter="true" limit=1 skip=999 sort={"_id":1} projection={"_id":1}
+2026-06-29T09:59:08.292Z [INFO] admin@::ffff:192.168.65.1: Query faults; filter="true"
+2026-06-29T09:59:08.956Z [INFO] admin@::ffff:192.168.65.1: Query presets; filter="true" limit=1 skip=999 sort={"_id":1} projection={"_id":1}
+2026-06-29T09:59:08.974Z [INFO] admin@::ffff:192.168.65.1: Count presets; filter="true" count=3
+2026-06-29T09:59:08.990Z [INFO] admin@::ffff:192.168.65.1: Query presets; filter="true"
+2026-06-29T09:59:08.995Z [INFO] admin@::ffff:192.168.65.1: Query provisions; filter="true"
+2026-06-29T09:59:11.037Z [INFO] admin@::ffff:192.168.65.1: Query provisions; filter="true" limit=1 skip=999 sort={"_id":1} projection={"_id":1}
+2026-06-29T09:59:11.041Z [INFO] admin@::ffff:192.168.65.1: Count provisions; filter="true" count=3
+2026-06-29T09:59:11.057Z [INFO] admin@::ffff:192.168.65.1: Query provisions; filter="true"
+2026-06-29T09:59:11.801Z [INFO] admin@::ffff:192.168.65.1: Query files; filter="true" limit=1 skip=999 sort={"_id":1} projection={"_id":1}
+2026-06-29T09:59:11.811Z [INFO] admin@::ffff:192.168.65.1: Count files; filter="true" count=0
+2026-06-29T09:59:11.821Z [INFO] admin@::ffff:192.168.65.1: Query files; filter="true"
+2026-06-29T09:59:14.682Z [INFO] admin@::ffff:192.168.65.1: Query config; filter="true"
+2026-06-29T09:59:16.960Z [INFO] admin@::ffff:192.168.65.1: Query config; filter="true"
+2026-06-29T09:59:30.207Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform > 1782726950071" count=0
+2026-06-29T09:59:30.243Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1780134870071" count=34
+2026-06-29T09:59:30.319Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782467670071 AND Events.Inform > 1782122070071" count=0
+2026-06-29T09:59:30.339Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782122070071 AND Events.Inform > 1780134870071" count=0
+2026-06-29T09:59:30.340Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"EPON\" OR VirtualParameters.getponmode = \"X_CU_EPON\"" count=0
+2026-06-29T09:59:30.322Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"GPON\" OR VirtualParameters.getponmode = \"X_CU_GPON\"" count=34
+2026-06-29T09:59:30.339Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782726950071 AND Events.Inform > 1782640470071" count=0
+2026-06-29T09:59:30.425Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower >= \"-26\" AND VirtualParameters.RXPower <> \"N/A\" AND VirtualParameters.RXPower < \"-50\"" count=2
+2026-06-29T09:59:30.427Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"Huawei Technologies Co., Ltd\" OR DeviceID.Manufacturer = \"EcomTech Technologies Co., Ltd\"" count=2
+2026-06-29T09:59:30.448Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"FiberHome\"" count=25
+2026-06-29T09:59:30.451Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZIONCOM\"" count=0
+2026-06-29T09:59:30.476Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZTE\"" count=5
+2026-06-29T09:59:30.478Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"MikroTik\"" count=0
+2026-06-29T09:59:30.528Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer <> \"MikroTik\" AND DeviceID.Manufacturer <> \"ZTE\" AND DeviceID.Manufacturer <> \"ZIONCOM\" AND DeviceID.Manufacturer <> \"EcomTech Technologies Co., Ltd\" AND DeviceID.Manufacturer <> \"FiberHome\" AND DeviceID.Manufacturer <> \"Huawei Technologies Co., Ltd\"" count=2
+2026-06-29T09:59:30.529Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782640470071" count=0
+2026-06-29T09:59:30.557Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782122070071 AND Events.Registered < 1782640470071" count=0
+2026-06-29T09:59:30.559Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1780134870071 AND Events.Registered < 1782122070071" count=0
+2026-06-29T09:59:30.570Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"Ethernet\" OR VirtualParameters.getponmode = \"\"" count=0
+2026-06-29T09:59:30.615Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower <= \"-21\" OR VirtualParameters.RXPower > \"-50\" AND VirtualParameters.RXPower <> \"N/A\"" count=15
+2026-06-29T09:59:30.617Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782640470071 AND Events.Inform > 1782467670071" count=0
+2026-06-29T09:59:30.621Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower > \"-21\" AND VirtualParameters.RXPower < \"-25.99\"" count=17
+2026-06-29T09:59:30.704Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"65\" AND VirtualParameters.gettemp < \"70\"" count=0
+2026-06-29T09:59:30.711Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp <= \"45\"" count=22
+2026-06-29T09:59:30.712Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp > \"45\" AND VirtualParameters.gettemp < \"60\"" count=10
+2026-06-29T09:59:30.718Z [INFO] admin@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"70\" AND VirtualParameters.gettemp <> \"N/A\"" count=0
+2026-06-29T09:59:32.550Z [INFO] admin@::ffff:192.168.65.1: Log out
+2026-06-29T09:59:32.626Z [WARN] ::ffff:192.168.65.1: Count devices not authorized; filter="Events.Inform < 1782640472556 AND Events.Inform > 1782467672556"
+2026-06-29T09:59:32.631Z [WARN] ::ffff:192.168.65.1: Count devices not authorized; filter="Events.Inform < 1782467672556 AND Events.Inform > 1782122072556"
+2026-06-29T09:59:32.639Z [WARN] ::ffff:192.168.65.1: Count devices not authorized; filter="Events.Inform < 1782122072556 AND Events.Inform > 1780134872556"
+2026-06-29T09:59:32.646Z [WARN] ::ffff:192.168.65.1: Count devices not authorized; filter="Events.Inform > 1782726952556"
+2026-06-29T09:59:32.675Z [WARN] ::ffff:192.168.65.1: Count devices not authorized; filter="Events.Inform < 1782726952556 AND Events.Inform > 1782640472556"
+2026-06-29T09:59:32.648Z [WARN] ::ffff:192.168.65.1: Count devices not authorized; filter="Events.Inform < 1780134872556"
+2026-06-29T09:59:32.656Z [WARN] ::ffff:192.168.65.1: Count devices not authorized; filter="VirtualParameters.getponmode = \"GPON\" OR VirtualParameters.getponmode = \"X_CU_GPON\""
+2026-06-29T09:59:32.687Z [WARN] ::ffff:192.168.65.1: Count devices not authorized; filter="VirtualParameters.RXPower <= \"-21\" OR VirtualParameters.RXPower > \"-50\" AND VirtualParameters.RXPower <> \"N/A\""
+2026-06-29T09:59:32.692Z [WARN] ::ffff:192.168.65.1: Count devices not authorized; filter="VirtualParameters.getponmode = \"Ethernet\" OR VirtualParameters.getponmode = \"\""
+2026-06-29T09:59:32.699Z [WARN] ::ffff:192.168.65.1: Count devices not authorized; filter="VirtualParameters.getponmode = \"EPON\" OR VirtualParameters.getponmode = \"X_CU_EPON\""
+2026-06-29T09:59:32.703Z [WARN] ::ffff:192.168.65.1: Count devices not authorized; filter="Events.Registered > 1780134872556 AND Events.Registered < 1782122072556"
+2026-06-29T09:59:32.708Z [WARN] ::ffff:192.168.65.1: Count devices not authorized; filter="VirtualParameters.RXPower >= \"-26\" AND VirtualParameters.RXPower <> \"N/A\" AND VirtualParameters.RXPower < \"-50\""
+2026-06-29T09:59:32.712Z [WARN] ::ffff:192.168.65.1: Count devices not authorized; filter="VirtualParameters.RXPower > \"-21\" AND VirtualParameters.RXPower < \"-25.99\""
+2026-06-29T09:59:32.722Z [WARN] ::ffff:192.168.65.1: Count devices not authorized; filter="VirtualParameters.gettemp >= \"70\" AND VirtualParameters.gettemp <> \"N/A\""
+2026-06-29T09:59:32.723Z [WARN] ::ffff:192.168.65.1: Count devices not authorized; filter="DeviceID.Manufacturer <> \"MikroTik\" AND DeviceID.Manufacturer <> \"ZTE\" AND DeviceID.Manufacturer <> \"ZIONCOM\" AND DeviceID.Manufacturer <> \"EcomTech Technologies Co., Ltd\" AND DeviceID.Manufacturer <> \"FiberHome\" AND DeviceID.Manufacturer <> \"Huawei Technologies Co., Ltd\""
+2026-06-29T09:59:32.729Z [WARN] ::ffff:192.168.65.1: Count devices not authorized; filter="Events.Registered > 1782640472556"
+2026-06-29T09:59:32.730Z [WARN] ::ffff:192.168.65.1: Count devices not authorized; filter="Events.Registered > 1782122072556 AND Events.Registered < 1782640472556"
+2026-06-29T09:59:36.084Z [INFO] ::ffff:192.168.65.1: Log in; username="siwarnet" method="local"
+2026-06-29T09:59:36.464Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="Events.Inform > 1782726956291" count=0
+2026-06-29T09:59:36.467Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782726956291 AND Events.Inform > 1782640476291" count=0
+2026-06-29T09:59:36.550Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782640476291 AND Events.Inform > 1782467676291" count=0
+2026-06-29T09:59:36.559Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782467676291 AND Events.Inform > 1782122076291" count=0
+2026-06-29T09:59:36.508Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782122076291 AND Events.Inform > 1780134876291" count=0
+2026-06-29T09:59:36.590Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1780134876291" count=34
+2026-06-29T09:59:36.582Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"GPON\" OR VirtualParameters.getponmode = \"X_CU_GPON\"" count=34
+2026-06-29T09:59:36.634Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"Ethernet\" OR VirtualParameters.getponmode = \"\"" count=0
+2026-06-29T09:59:36.636Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"EPON\" OR VirtualParameters.getponmode = \"X_CU_EPON\"" count=0
+2026-06-29T09:59:36.688Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower >= \"-26\" AND VirtualParameters.RXPower <> \"N/A\" AND VirtualParameters.RXPower < \"-50\"" count=2
+2026-06-29T09:59:36.690Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"FiberHome\"" count=25
+2026-06-29T09:59:36.693Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZIONCOM\"" count=0
+2026-06-29T09:59:36.786Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZTE\"" count=5
+2026-06-29T09:59:36.809Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"MikroTik\"" count=0
+2026-06-29T09:59:36.831Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer <> \"MikroTik\" AND DeviceID.Manufacturer <> \"ZTE\" AND DeviceID.Manufacturer <> \"ZIONCOM\" AND DeviceID.Manufacturer <> \"EcomTech Technologies Co., Ltd\" AND DeviceID.Manufacturer <> \"FiberHome\" AND DeviceID.Manufacturer <> \"Huawei Technologies Co., Ltd\"" count=2
+2026-06-29T09:59:36.976Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower <= \"-21\" OR VirtualParameters.RXPower > \"-50\" AND VirtualParameters.RXPower <> \"N/A\"" count=15
+2026-06-29T09:59:36.997Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower > \"-21\" AND VirtualParameters.RXPower < \"-25.99\"" count=17
+2026-06-29T09:59:37.008Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782640476291" count=0
+2026-06-29T09:59:37.015Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782122076291 AND Events.Registered < 1782640476291" count=0
+2026-06-29T09:59:37.031Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1780134876291 AND Events.Registered < 1782122076291" count=0
+2026-06-29T09:59:37.080Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"70\" AND VirtualParameters.gettemp <> \"N/A\"" count=0
+2026-06-29T09:59:37.000Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"Huawei Technologies Co., Ltd\" OR DeviceID.Manufacturer = \"EcomTech Technologies Co., Ltd\"" count=2
+2026-06-29T09:59:37.079Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp <= \"45\"" count=22
+2026-06-29T09:59:37.163Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp > \"45\" AND VirtualParameters.gettemp < \"60\"" count=10
+2026-06-29T09:59:37.164Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"65\" AND VirtualParameters.gettemp < \"70\"" count=0
+2026-06-29T09:59:38.522Z [INFO] siwarnet@::ffff:192.168.65.1: Query presets; filter="true" limit=1 skip=999 sort={"_id":1} projection={"_id":1}
+2026-06-29T09:59:38.531Z [INFO] siwarnet@::ffff:192.168.65.1: Count presets; filter="true" count=3
+2026-06-29T09:59:38.553Z [INFO] siwarnet@::ffff:192.168.65.1: Query provisions; filter="true"
+2026-06-29T09:59:38.555Z [INFO] siwarnet@::ffff:192.168.65.1: Query presets; filter="true"
+2026-06-29T09:59:41.881Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="true" count=34
+2026-06-29T09:59:41.883Z [INFO] siwarnet@::ffff:192.168.65.1: Query devices; filter="true" limit=1 skip=999 sort={"DeviceID.ID":1} projection={"DeviceID.ID":1}
+2026-06-29T09:59:41.925Z [INFO] siwarnet@::ffff:192.168.65.1: Query devices; filter="true"
+2026-06-29T10:03:07.933Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="Events.Inform > 1782727167876" count=0
+2026-06-29T10:03:07.946Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1780135087876" count=34
+2026-06-29T10:03:08.006Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782640687876 AND Events.Inform > 1782467887876" count=0
+2026-06-29T10:03:08.008Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"GPON\" OR VirtualParameters.getponmode = \"X_CU_GPON\"" count=34
+2026-06-29T10:03:08.032Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782122287876 AND Events.Inform > 1780135087876" count=0
+2026-06-29T10:03:08.072Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782467887876 AND Events.Inform > 1782122287876" count=0
+2026-06-29T10:03:08.076Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"EPON\" OR VirtualParameters.getponmode = \"X_CU_EPON\"" count=0
+2026-06-29T10:03:08.078Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782727167876 AND Events.Inform > 1782640687876" count=0
+2026-06-29T10:03:08.244Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower > \"-21\" AND VirtualParameters.RXPower < \"-25.99\"" count=17
+2026-06-29T10:03:08.249Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower >= \"-26\" AND VirtualParameters.RXPower <> \"N/A\" AND VirtualParameters.RXPower < \"-50\"" count=2
+2026-06-29T10:03:08.253Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"Huawei Technologies Co., Ltd\" OR DeviceID.Manufacturer = \"EcomTech Technologies Co., Ltd\"" count=2
+2026-06-29T10:03:08.301Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZIONCOM\"" count=0
+2026-06-29T10:03:08.304Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"FiberHome\"" count=25
+2026-06-29T10:03:08.307Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"Ethernet\" OR VirtualParameters.getponmode = \"\"" count=0
+2026-06-29T10:03:08.315Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower <= \"-21\" OR VirtualParameters.RXPower > \"-50\" AND VirtualParameters.RXPower <> \"N/A\"" count=15
+2026-06-29T10:03:08.315Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZTE\"" count=5
+2026-06-29T10:03:08.319Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"MikroTik\"" count=0
+2026-06-29T10:03:08.374Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782122287876 AND Events.Registered < 1782640687876" count=0
+2026-06-29T10:03:08.382Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1780135087876 AND Events.Registered < 1782122287876" count=0
+2026-06-29T10:03:08.414Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"65\" AND VirtualParameters.gettemp < \"70\"" count=0
+2026-06-29T10:03:08.416Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"70\" AND VirtualParameters.gettemp <> \"N/A\"" count=0
+2026-06-29T10:03:08.458Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer <> \"MikroTik\" AND DeviceID.Manufacturer <> \"ZTE\" AND DeviceID.Manufacturer <> \"ZIONCOM\" AND DeviceID.Manufacturer <> \"EcomTech Technologies Co., Ltd\" AND DeviceID.Manufacturer <> \"FiberHome\" AND DeviceID.Manufacturer <> \"Huawei Technologies Co., Ltd\"" count=2
+2026-06-29T10:03:08.460Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782640687876" count=0
+2026-06-29T10:03:08.464Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp <= \"45\"" count=22
+2026-06-29T10:03:08.467Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp > \"45\" AND VirtualParameters.gettemp < \"60\"" count=10
+2026-06-29T10:03:09.782Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782122289716 AND Events.Inform > 1780135089716" count=0
+2026-06-29T10:03:09.785Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1780135089716" count=34
+2026-06-29T10:03:09.817Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="Events.Inform > 1782727169716" count=0
+2026-06-29T10:03:09.820Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782467889716 AND Events.Inform > 1782122289716" count=0
+2026-06-29T10:03:09.823Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782640689716 AND Events.Inform > 1782467889716" count=0
+2026-06-29T10:03:09.824Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="Events.Inform < 1782727169716 AND Events.Inform > 1782640689716" count=0
+2026-06-29T10:03:09.839Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"GPON\" OR VirtualParameters.getponmode = \"X_CU_GPON\"" count=34
+2026-06-29T10:03:09.841Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"EPON\" OR VirtualParameters.getponmode = \"X_CU_EPON\"" count=0
+2026-06-29T10:03:09.872Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"Huawei Technologies Co., Ltd\" OR DeviceID.Manufacturer = \"EcomTech Technologies Co., Ltd\"" count=2
+2026-06-29T10:03:09.875Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"FiberHome\"" count=25
+2026-06-29T10:03:09.911Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZIONCOM\"" count=0
+2026-06-29T10:03:09.913Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"ZTE\"" count=5
+2026-06-29T10:03:09.991Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer = \"MikroTik\"" count=0
+2026-06-29T10:03:10.056Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="DeviceID.Manufacturer <> \"MikroTik\" AND DeviceID.Manufacturer <> \"ZTE\" AND DeviceID.Manufacturer <> \"ZIONCOM\" AND DeviceID.Manufacturer <> \"EcomTech Technologies Co., Ltd\" AND DeviceID.Manufacturer <> \"FiberHome\" AND DeviceID.Manufacturer <> \"Huawei Technologies Co., Ltd\"" count=2
+2026-06-29T10:03:10.120Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782640689716" count=0
+2026-06-29T10:03:10.123Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1782122289716 AND Events.Registered < 1782640689716" count=0
+2026-06-29T10:03:10.202Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.getponmode = \"Ethernet\" OR VirtualParameters.getponmode = \"\"" count=0
+2026-06-29T10:03:10.241Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="Events.Registered > 1780135089716 AND Events.Registered < 1782122289716" count=0
+2026-06-29T10:03:10.255Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp <= \"45\"" count=22
+2026-06-29T10:03:10.276Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"70\" AND VirtualParameters.gettemp <> \"N/A\"" count=0
+2026-06-29T10:03:10.216Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower <= \"-21\" OR VirtualParameters.RXPower > \"-50\" AND VirtualParameters.RXPower <> \"N/A\"" count=15
+2026-06-29T10:03:10.301Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower > \"-21\" AND VirtualParameters.RXPower < \"-25.99\"" count=17
+2026-06-29T10:03:10.355Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp > \"45\" AND VirtualParameters.gettemp < \"60\"" count=10
+2026-06-29T10:03:10.357Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower >= \"-26\" AND VirtualParameters.RXPower <> \"N/A\" AND VirtualParameters.RXPower < \"-50\"" count=2
+2026-06-29T10:03:10.365Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"65\" AND VirtualParameters.gettemp < \"70\"" count=0

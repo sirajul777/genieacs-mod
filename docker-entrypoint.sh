@@ -5,7 +5,9 @@ set -e
 mkdir -p /opt/genieacs /var/log/genieacs
 if [ -d "/var/frontend" ]; then
     rm -rf  /usr/local/lib/node_modules/genieacs/public 2>/dev/null || true
-    cp -r /var/frontend/public /usr/local/lib/node_modules/ 2>/dev/null || true
+    rm -rf  /usr/local/lib/node_modules/genieacs/bin 2>/dev/null || true
+    cp -r /var/frontend/bin /usr/local/lib/node_modules/genieacs 2>/dev/null || true
+    cp -r /var/frontend/public /usr/local/lib/node_modules/genieacs 2>/dev/null || true
 fi
 
 # Export variables so the background binaries can read them

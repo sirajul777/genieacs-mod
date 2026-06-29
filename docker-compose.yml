@@ -8,8 +8,8 @@ services:
     restart: always
     user: root
     volumes:
-      - /root/genieacs-mod/data/db:/data/db
-      - /root/genieacs-mod/data/configdb:/data/configdb
+      - ./genieacs-mod/data/db:/data/db
+      - ./genieacs-mod/data/configdb:/data/configdb
     networks:
       - genieacs_network
     ports:
@@ -35,7 +35,7 @@ services:
       - "1557:1557" # NBI
       - "1567:1567" # FS
     volumes:
-      - /root/genieacs-mod/data/logs:/var/log/genieacs
+      - ./genieacs-mod/data/logs:/var/log/genieacs
     depends_on:
       - mongo
 

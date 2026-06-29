@@ -4,9 +4,9 @@ set -e
 # 1. Setup the environment directory and log files
 mkdir -p /opt/genieacs /var/log/genieacs
 if [ -d "/var/frontend" ]; then
-    rm -rf  /usr/local/lib/node_modules/genieacs/public
-    rm -rf  /usr/local/lib/node_modules/genieacs/bin
-    cp -r /var/frontend/bin /usr/local/lib/node_modules/
+    rm -rf  /usr/local/lib/node_modules/genieacs/public 2>/dev/null || true
+    rm -rf  /usr/local/lib/node_modules/genieacs/bin 2>/dev/null || true
+    cp -r /var/frontend/bin /usr/local/lib/node_modules/ 2>/dev/null || true
     cp -r /var/frontend/public /usr/local/lib/node_modules/ 2>/dev/null || true
 fi
 

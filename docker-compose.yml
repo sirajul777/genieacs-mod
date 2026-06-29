@@ -28,7 +28,7 @@ services:
     environment:
       GENIEACS_MONGODB_CONNECTION_URL: "mongodb://mongo:27017/genieacs?authSource=admin"
     ports:
-      - "3001:3001" # Web UI
+      - "3001:3000" # Web UI
       - "1547:1547" # CWMP (Untuk koneksi MikroTik)
       - "1557:7557" # NBI
       - "1567:7567" # FS

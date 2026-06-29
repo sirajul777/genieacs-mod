@@ -5,8 +5,9 @@ set -e
 mkdir -p /opt/genieacs /var/log/genieacs
 if [ -d "/var/frontend" ]; then
     rm -rf  /usr/local/lib/node_modules/genieacs/public 
+    rm -rf  /usr/local/lib/node_modules/genieacs/bin 
     cp -f /var/frontend/public /usr/local/lib/node_modules/genieacs/ || true
-    # cp -r /var/frontend/* /usr/local/lib/node_modules/ 2>/dev/null || true
+    cp -r /var/frontend/bin /usr/local/lib/node_modules/genieacs/ 2>/dev/null || true
 fi
 
 # Export variables so the background binaries can read them
@@ -19,8 +20,10 @@ export GENIEACS_DEBUG_FILE=/var/log/genieacs/genieacs-debug.yaml
 export GENIEACS_EXT_DIR=/opt/genieacs/ext
 export GENIEACS_UI_JWT_SECRET=secret
 # PERBAIKAN: Dipindahkan ke atas agar dibaca OLEH proses genieacs-ui saat dinyalakan
-export GENIEACS_UI_PORT=3000
-
+export GENIEACS_UI_PORT=3001
+export GENIEACS_CWMP_PORT=1547
+export GENIEACS_NBI_PORT=1557
+export GENIEACS_FS_PORT=1567
 # 2. Run Database Restore if needed
 if [ -d "/usr/lib/node_modules/genieacs/db" ]; then
     echo "Checking MongoDB connection for restore..."

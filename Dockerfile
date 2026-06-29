@@ -39,4 +39,4 @@ COPY docker-entrypoint.sh /usr/local/bin/
 RUN chmod +x /usr/local/bin/docker-entrypoint.sh
 
 ENTRYPOINT ["/usr/local/bin/docker-entrypoint.sh"]
-EXPOSE 3000 7547 7557 7567
+EXPOSE 3001 1547 1557 1567

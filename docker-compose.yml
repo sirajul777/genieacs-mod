@@ -30,8 +30,8 @@ services:
     ports:
       - "3001:3001" # Web UI
       - "1547:1547" # CWMP (Untuk koneksi MikroTik)
-      - "1557:1557" # NBI
-      - "1567:1567" # FS
+      - "1557:7557" # NBI
+      - "1567:7567" # FS
     volumes:
       - /root/genieacs-mod/data/logs:/var/log/genieacs
     depends_on:

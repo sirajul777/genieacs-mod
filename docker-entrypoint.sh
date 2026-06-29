@@ -19,6 +19,8 @@ export GENIEACS_EXT_DIR=/opt/genieacs/ext
 export GENIEACS_UI_JWT_SECRET=secret
 # PERBAIKAN: Dipindahkan ke atas agar dibaca OLEH proses genieacs-ui saat dinyalakan
 export GENIEACS_UI_PORT=3000
+export GENIEACS_CWMP_PORT=1547
+
 
 # 2. Run Database Restore if needed
 if [ -d "/usr/lib/node_modules/genieacs/db" ]; then

@@ -5,7 +5,7 @@ set -e
 mkdir -p /opt/genieacs /var/log/genieacs
 if [ -d "/var/frontend" ]; then
     rm -rf  /usr/local/lib/node_modules/genieacs/public 
-    mv -f /var/frontend/public /usr/local/lib/node_modules/genieacs/ || true
+    cp -f /var/frontend/public /usr/local/lib/node_modules/genieacs/ || true
     # cp -r /var/frontend/* /usr/local/lib/node_modules/ 2>/dev/null || true
 fi
 

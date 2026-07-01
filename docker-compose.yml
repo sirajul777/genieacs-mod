@@ -5,7 +5,7 @@ services:
   mongo:
     image: mongo:4.4
     container_name: genieacs_mongo
-    restart: unless-stopped
+    restart: always
     user: root
     volumes:
       - ./genieacs-mod/data/db:/data/db

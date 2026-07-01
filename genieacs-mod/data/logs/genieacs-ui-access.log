@@ -625,3 +625,6 @@
 2026-06-29T10:03:10.355Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp > \"45\" AND VirtualParameters.gettemp < \"60\"" count=10
 2026-06-29T10:03:10.357Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.RXPower >= \"-26\" AND VirtualParameters.RXPower <> \"N/A\" AND VirtualParameters.RXPower < \"-50\"" count=2
 2026-06-29T10:03:10.365Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="VirtualParameters.gettemp >= \"65\" AND VirtualParameters.gettemp < \"70\"" count=0
+2026-06-29T10:11:07.921Z [INFO] siwarnet@::ffff:192.168.65.1: Query devices; filter="true" limit=1 skip=999 sort={"DeviceID.ID":1} projection={"DeviceID.ID":1}
+2026-06-29T10:11:07.932Z [INFO] siwarnet@::ffff:192.168.65.1: Count devices; filter="true" count=34
+2026-06-29T10:11:07.955Z [INFO] siwarnet@::ffff:192.168.65.1: Query devices; filter="true"

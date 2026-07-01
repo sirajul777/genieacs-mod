@@ -8,8 +8,8 @@ services:
     restart: always
     user: root
     volumes:
-      - ./genieacs-mod/data/db:/data/db
-      - ./genieacs-mod/data/configdb:/data/configdb
+      - ./root/data/db:/data/db
+      - ./root/data/configdb:/data/configdb
     networks:
       - genieacs_network
     ports:

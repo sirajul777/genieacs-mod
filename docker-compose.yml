@@ -54,5 +54,7 @@ services:
     restart: unless-stopped
 
 networks:
+  genieacs-panel-api:
+    driver: bridge
   genieacs_network:
     driver: bridge

@@ -1335,7 +1335,7 @@ services:
 
   genieacs-panel-api:
     image: solusidigitalnet/genieacspanelapi:latest
-    container_name: genieacs-panel-api
+    container_name: "genieacs-panel-api-${INSTANCE_NAME}"
     ports:
       - "${PORT_GUI}:1997"
     extra_hosts:

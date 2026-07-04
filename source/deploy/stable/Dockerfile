@@ -35,7 +35,7 @@ RUN mkdir -p /opt/genieacs /opt/genieacs/ext /var/log/genieacs && \
 # 7. Copy file & entrypoint
 COPY --chown=genieacs:genieacs genieacs /var/frontend/
 COPY --chown=genieacs:genieacs genieacs-backup/genieacs /usr/lib/node_modules/genieacs/db
-COPY --chown=genieacs:genieacs deploy/stable/docker-entrypoint.sh /usr/local/bin/
+COPY --chown=genieacs:genieacs docker-entrypoint.sh /usr/local/bin/
 RUN chmod +x /usr/local/bin/docker-entrypoint.sh
 
 ENTRYPOINT ["/usr/local/bin/docker-entrypoint.sh"]

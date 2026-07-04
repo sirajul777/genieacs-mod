@@ -43,3 +43,11 @@ server {
     }
 }
 EOF
+
+
+ # 1. Buat L2TP Client
+  /interface l2tp-client add name=Tunnel_GenieACS_Mostech connect-to=157.10.252.115 user=siwarnet password=Mds34uSk47vf disabled=no
+
+  # 2. Firewall: Allow L2TP forward (POSISI PALING ATAS!)
+  /ip firewall filter add chain=forward in-interface=Tunnel_GenieACS_Mostech action=accept comment="Allow L2TP to LAN - By Mostech" place-before=0
+  /ip firewall filter add chain=forward out-interface=Tunnel_GenieACS_Mostech action=accept comment="Allow LAN to L2TP - By Mostech" place-before=1

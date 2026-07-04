@@ -852,6 +852,7 @@ services:
       - ./nginx.conf:/etc/nginx/nginx.conf:ro
       - ./conf.d:/etc/nginx/conf.d:ro
       - ./ssl:/etc/letsencrypt:ro
+      - /var/www/html:/var/www/html
 DCOMPOSE
 
   ok "Nginx reconfigured with SSL."
@@ -916,6 +917,7 @@ services:
       - ./nginx.conf:/etc/nginx/nginx.conf:ro
       - ./conf.d:/etc/nginx/conf.d:ro
       - ./ssl:/etc/letsencrypt:ro
+      - /var/www/html:/var/www/html
 DCOMPOSE
     else
       cat > "$NGINX_DIR/docker-compose.yml" <<'DCOMPOSE'
@@ -931,6 +933,7 @@ services:
     volumes:
       - ./nginx.conf:/etc/nginx/nginx.conf:ro
       - ./conf.d:/etc/nginx/conf.d:ro
+      - /var/www/html:/var/www/html
 DCOMPOSE
     fi
     ok "Nginx compose created."
@@ -1419,7 +1422,7 @@ EOF
     else
       echo -e "  ${C}Web UI${N}  : ${W}http://acs-${INSTANCE_NAME}.${BASE_DOMAIN}${N}"
     fi
-      echo -e "  ${C}Web GUI${N}  : ${W}http://acs-${INSTANCE_NAME}-GUI.${BASE_DOMAIN}${N}"
+      echo -e "  ${C}Web GUI${N}  : ${W}http://acs-${INSTANCE_NAME}-gui.${BASE_DOMAIN}${N}"
     echo -e "  ${C}CWMP${N}    : http://cwmp-${INSTANCE_NAME}.${BASE_DOMAIN}"
     echo -e "  ${C}NBI${N}     : http://nbi-${INSTANCE_NAME}.${BASE_DOMAIN}"
     echo -e "  ${C}FS${N}      : http://fs-${INSTANCE_NAME}.${BASE_DOMAIN}"

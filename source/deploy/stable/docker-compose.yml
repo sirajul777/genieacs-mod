@@ -1,43 +1,74 @@
-version: "3.3"
+version: "3.8"
 
 services:
-  # Layanan Database MongoDB
-  mongo:
+  mongodb:
     image: mongo:4.4
-    container_name: genieacs_mongo
     restart: always
-    user: root
     volumes:
-      - ./root/data/db:/data/db
-      - ./root/data/configdb:/data/configdb
+      - mongo-data:/data/db
     networks:
-      - genieacs_network
-    ports:
-      - "27018:27017"
-    healthcheck:
-      test: ["CMD", "mongo", "--eval", "db.adminCommand('ping')"]
-      interval: 10s
-      timeout: 5s
-      retries: 5
+      - genieacs-net
 
-  # Layanan Aplikasi GenieACS
-  genieacs:
-    image: genieacs-mod:latest
-    container_name: genieacs_siwarnet
+  genieacs-cwmp:
+    build:
+      context: ../../stable
+      dockerfile: ../deploy/stable/Dockerfile
     restart: always
-    networks:
-      - genieacs_network
     environment:
-      GENIEACS_MONGODB_CONNECTION_URL: "mongodb://mongo:27017/genieacs?authSource=admin"
+      - GENIEACS_MONGODB_CONNECTION_URL=mongodb://mongodb:27017/genieacs
     ports:
-      - "3001:3000" # Web UI
-      - "1547:1547" # CWMP (Untuk koneksi MikroTik)
-      - "1557:1557" # NBI
-      - "1567:1567" # FS
-    volumes:
-      - ./genieacs-mod/data/logs:/var/log/genieacs
+      - "7547:7547"
+    networks:
+      - genieacs-net
     depends_on:
-      - mongo
+      - mongodb
+    command: ./dist/bin/genieacs-cwmp
+
+  genieacs-nbi:
+    build:
+      context: ../../stable
+      dockerfile: ../deploy/stable/Dockerfile
+    restart: always
+    environment:
+      - GENIEACS_MONGODB_CONNECTION_URL=mongodb://mongodb:27017/genieacs
+    ports:
+      - "7557:7557"
+    networks:
+      - genieacs-net
+    depends_on:
+      - mongodb
+    command: ./dist/bin/genieacs-nbi
+
+  genieacs-fs:
+    build:
+      context: ../../stable
+      dockerfile: ../deploy/stable/Dockerfile
+    restart: always
+    environment:
+      - GENIEACS_MONGODB_CONNECTION_URL=mongodb://mongodb:27017/genieacs
+    ports:
+      - "7567:7567"
+    networks:
+      - genieacs-net
+    depends_on:
+      - mongodb
+    command: ./dist/bin/genieacs-fs
+
+  genieacs-ui:
+    build:
+      context: ../../stable
+      dockerfile: ../deploy/stable/Dockerfile
+    restart: always
+    environment:
+      - GENIEACS_MONGODB_CONNECTION_URL=mongodb://mongodb:27017/genieacs
+      - GENIEACS_UI_JWT_SECRET=super_secret_jwt_key_change_me
+    ports:
+      - "3000:3000"
+    networks:
+      - genieacs-net
+    depends_on:
+      - mongodb
+    command: ./dist/bin/genieacs-ui
   genieacs-panel-api:
     image: solusidigitalnet/genieacspanelapi:latest
     container_name: genieacs-panel-api
@@ -53,8 +84,8 @@ services:
       - NODE_ENV=production
     restart: unless-stopped
 
+volumes:
+  mongo-data:
+
 networks:
-  genieacs-panel-api:
-    driver: bridge
-  genieacs_network:
-    driver: bridge
+  genieacs-net:

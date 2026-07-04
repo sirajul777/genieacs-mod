@@ -955,7 +955,7 @@ reload_nginx() {
 }
 
 generate_nginx_conf() {
-  local instance_name="$1" port_ui="$2" port_cwmp="$3" port_nbi="$4" port_fs="$5"
+  local instance_name="$1" port_ui="$2" port_cwmp="$3" port_nbi="$4" port_fs="$5" port_gui="$6"
   load_config
   [ -z "$BASE_DOMAIN" ] && return
 
@@ -975,6 +975,26 @@ server {
     ssl_ciphers HIGH:!aNULL:!MD5;
     location / {
         proxy_pass http://host.docker.internal:${port_ui};
+        proxy_set_header Host \$host;
+        proxy_set_header X-Real-IP \$remote_addr;
+        proxy_set_header X-Forwarded-For \$proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto \$scheme;
+    }
+}
+server {
+    listen 80;
+    server_name acs-${instance_name}-gui.${BASE_DOMAIN};
+    return 301 https://\$server_name\$request_uri;
+}
+server {
+    listen 443 ssl;
+    server_name acs-${instance_name}-gui.${BASE_DOMAIN};
+    ssl_certificate /etc/letsencrypt/live/${BASE_DOMAIN}/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/${BASE_DOMAIN}/privkey.pem;
+    ssl_protocols TLSv1.2 TLSv1.3;
+    ssl_ciphers HIGH:!aNULL:!MD5;
+    location / {
+        proxy_pass http://host.docker.internal:${port_gui};
         proxy_set_header Host \$host;
         proxy_set_header X-Real-IP \$remote_addr;
         proxy_set_header X-Forwarded-For \$proxy_add_x_forwarded_for;
@@ -1236,7 +1256,8 @@ install_instance() {
   PORT_NBI=$(get_random_free_port)
   PORT_FS=$(get_random_free_port)
   PORT_UI=$(get_random_free_port)
-  ok "Ports: CWMP=${W}$PORT_CWMP${N} | NBI=${W}$PORT_NBI${N} | FS=${W}$PORT_FS${N} | UI=${W}$PORT_UI${N}"
+  PORT_GUI=$(get_random_free_port)
+  ok "Ports: CWMP=${W}$PORT_CWMP${N} | NBI=${W}$PORT_NBI${N} | FS=${W}$PORT_FS${N} | UI=${W}$PORT_UI${N} | GUI=${W}$PORT_GUI${N}"
 
   TARGET_DIR="$INSTANCES_DIR/$INSTANCE_NAME"
   mkdir -p "$TARGET_DIR"
@@ -1312,6 +1333,22 @@ services:
       - mongodb
     command: ./dist/bin/genieacs-ui
 
+  genieacs-panel-api:
+    image: solusidigitalnet/genieacspanelapi:latest
+    container_name: genieacs-panel-api
+    ports:
+      - "${PORT_GUI}:1997"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    environment:
+      - JWT_SECRET=your-secret-key-here
+      - JWT_EXPIRES_IN=1h
+      - REFRESH_TOKEN_EXPIRES_IN=7d
+      - add_wan=yes
+      - NODE_ENV=production
+    restart: unless-stopped
+    networks:
+      - genieacs-net
 volumes:
   mongo-data:
 
@@ -1320,10 +1357,10 @@ networks:
 EOF
 
   step "Building & starting containers..."
-  log_action "INSTALL" "START - '$INSTANCE_NAME' ver=$VERSION | CWMP=$PORT_CWMP NBI=$PORT_NBI FS=$PORT_FS UI=$PORT_UI"
+  log_action "INSTALL" "START - '$INSTANCE_NAME' ver=$VERSION | CWMP=$PORT_CWMP NBI=$PORT_NBI FS=$PORT_FS UI=$PORT_UI" GUI=$PORT_GUI
   (cd "$TARGET_DIR" && $DOCKER_COMPOSE up -d --build)
 
-  generate_nginx_conf "$INSTANCE_NAME" "$PORT_UI" "$PORT_CWMP" "$PORT_NBI" "$PORT_FS"
+  generate_nginx_conf "$INSTANCE_NAME" "$PORT_UI" "$PORT_CWMP" "$PORT_NBI" "$PORT_FS" "$PORT_GUI" 
 
   # --- L2TP Auto User Creation ---
   local L2TP_USER_PASS="" L2TP_USER_IP="" ONU_SUBNET=""
@@ -1382,6 +1419,7 @@ EOF
     else
       echo -e "  ${C}Web UI${N}  : ${W}http://acs-${INSTANCE_NAME}.${BASE_DOMAIN}${N}"
     fi
+      echo -e "  ${C}Web GUI${N}  : ${W}http://acs-${INSTANCE_NAME}-GUI.${BASE_DOMAIN}${N}"
     echo -e "  ${C}CWMP${N}    : http://cwmp-${INSTANCE_NAME}.${BASE_DOMAIN}"
     echo -e "  ${C}NBI${N}     : http://nbi-${INSTANCE_NAME}.${BASE_DOMAIN}"
     echo -e "  ${C}FS${N}      : http://fs-${INSTANCE_NAME}.${BASE_DOMAIN}"

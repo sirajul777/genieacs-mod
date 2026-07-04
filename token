@@ -1,0 +1,45 @@
+cfut_IvpEAh4kf1TS4nUxzdjAEStPr9fnGMQwbI8LDZH5c9150f49
+
+cat > "/etc/nginx/sites-available/umkm_kkd" <<EOF 
+server {
+    listen 8088;
+    server_name 157.10.252.115;
+    root /var/www/html/umkm_nanas_ldu/public;
+    index index.php index.html;
+
+    #add_header X-Frame-Options "SAMEORIGIN";
+    #add_header X-Content-Type-Options "nosniff";
+    #add_header Access-Control-Allow-Methods "GET" always;
+    charset utf-8;
+
+    location / {
+        try_files $uri $uri/ /index.php?$query_string;
+    }
+
+    location /storage {
+        add_header Access-Control-Allow-Methods "GET" always;
+        add_header Access-Control-Allow-Origin "*" always;
+        add_header Access-Control-Allow-Headers "Content-Type, Accept, Origin" always;
+
+        alias /var/www/html/mambaul_ulum/storage/app/public;
+        try_files $uri $uri/ =404;
+    }
+
+    location = /favicon.ico { access_log off; log_not_found off; }
+    location = /robots.txt  { access_log off; log_not_found off; }
+
+    error_page 404 /index.php;
+    client_max_body_size 100M;
+
+    location ~ \.php$ {
+        fastcgi_pass unix:/run/php/php8.3-fpm.sock;
+        fastcgi_param SCRIPT_FILENAME $realpath_root$fastcgi_script_name;
+        include fastcgi_params;
+        fastcgi_param PHP_VALUE "upload_max_filesize=100M \n post_max_size=100M";
+    }
+
+    location ~ /\.(?!well-known).* {
+        deny all;
+    }
+}
+EOF

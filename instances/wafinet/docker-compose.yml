@@ -1,0 +1,91 @@
+services:
+  mongodb:
+    image: mongo:4.4
+    restart: always
+    volumes:
+      - mongo-data:/data/db
+    networks:
+      - genieacs-net
+
+  genieacs-cwmp:
+    build:
+      context: ../../source/stable
+      dockerfile: ../deploy/stable/Dockerfile
+    restart: always
+    environment:
+      - GENIEACS_MONGODB_CONNECTION_URL=mongodb://mongodb:27017/genieacs
+    ports:
+      - "8674:7547"
+    networks:
+      - genieacs-net
+    depends_on:
+      - mongodb
+    command: ./dist/bin/genieacs-cwmp
+
+  genieacs-nbi:
+    build:
+      context: ../../source/stable
+      dockerfile: ../deploy/stable/Dockerfile
+    restart: always
+    environment:
+      - GENIEACS_MONGODB_CONNECTION_URL=mongodb://mongodb:27017/genieacs
+    ports:
+      - "1870:7557"
+    networks:
+      - genieacs-net
+    depends_on:
+      - mongodb
+    command: ./dist/bin/genieacs-nbi
+
+  genieacs-fs:
+    build:
+      context: ../../source/stable
+      dockerfile: ../deploy/stable/Dockerfile
+    restart: always
+    environment:
+      - GENIEACS_MONGODB_CONNECTION_URL=mongodb://mongodb:27017/genieacs
+    ports:
+      - "2540:7567"
+    networks:
+      - genieacs-net
+    depends_on:
+      - mongodb
+    command: ./dist/bin/genieacs-fs
+
+  genieacs-ui:
+    build:
+      context: ../../source/stable
+      dockerfile: ../deploy/stable/Dockerfile
+    restart: always
+    environment:
+      - GENIEACS_MONGODB_CONNECTION_URL=mongodb://mongodb:27017/genieacs
+      - GENIEACS_UI_JWT_SECRET=super_secret_wafinet
+    ports:
+      - "3948:3000"
+    networks:
+      - genieacs-net
+    depends_on:
+      - mongodb
+    command: ./dist/bin/genieacs-ui
+
+  genieacs-panel-api:
+    image: solusidigitalnet/genieacspanelapi:latest
+    container_name: "genieacs-panel-api-wafinet"
+    ports:
+      - "8614:1997"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    environment:
+      - JWT_SECRET=your-secret-key-here
+      - JWT_EXPIRES_IN=1h
+      - REFRESH_TOKEN_EXPIRES_IN=7d
+      - add_wan=yes
+      - NODE_ENV=production
+    restart: unless-stopped
+    networks:
+      - genieacs-net
+volumes:
+  mongo-data:
+
+networks:
+  genieacs-net:

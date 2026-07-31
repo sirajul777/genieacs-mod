@@ -51,3 +51,97 @@ EOF
   # 2. Firewall: Allow L2TP forward (POSISI PALING ATAS!)
   /ip firewall filter add chain=forward in-interface=Tunnel_GenieACS_Mostech action=accept comment="Allow L2TP to LAN - By Mostech" place-before=0
   /ip firewall filter add chain=forward out-interface=Tunnel_GenieACS_Mostech action=accept comment="Allow LAN to L2TP - By Mostech" place-before=1
+
+
+
+cat > "/home/wafinet/genieacs-mod/manager/nginx/conf.d/umkm_nanas.conf" <<EOF
+  # Port 80: Automatic HTTP to HTTPS Redirect
+server {
+    listen 80;
+    server_name umkm-kkd.maloka.web.id;
+    return 301 https://;
+}
+
+# Port 443: Secure HTTPS Block
+server {
+    listen 443 ssl;
+    server_name umkm-kkd.maloka.web.id;
+    root /var/www/html/UMKM_KRD/public;
+    index index.php index.html;
+
+    ssl_certificate /etc/letsencrypt/live/maloka.web.id/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/maloka.web.id/privkey.pem;
+    ssl_protocols TLSv1.2 TLSv1.3;
+    ssl_ciphers HIGH:!aNULL:!MD5;
+
+    charset utf-8;
+
+    location / {
+        try_files  / /index.php?;
+    }
+
+    location /storage {
+        add_header Access-Control-Allow-Methods "GET" always;
+        add_header Access-Control-Allow-Origin "*" always;
+        add_header Access-Control-Allow-Headers "Content-Type, Accept, Origin" always;
+
+        alias /var/www/html/UMKM_KRD/storage/app/public;
+        try_files  / =404;
+    }
+
+    location = /favicon.ico { access_log off; log_not_found off; }
+    location = /robots.txt  { access_log off; log_not_found off; }
+
+    error_page 404 /index.php;
+    client_max_body_size 100M;
+
+    # PHP Processing via Host TCP Port Instead of Unix Socket
+    location ~ \.php$ {
+        fastcgi_pass host.docker.internal:9009;
+        fastcgi_index index.php;
+        fastcgi_param SCRIPT_FILENAME /var/www/html/UMKM_KRD/public$fastcgi_script_name;
+        include fastcgi_params;
+        fastcgi_param PHP_VALUE "upload_max_filesize=100M \n post_max_size=100M";
+    }
+
+    location ~ /\.(?!well-known).* {
+        deny all;
+    }
+}
+EOF
+
+
+
+  Web UI  : https://acs-siwarnet.maloka.web.id
+  Web GUI  : http://acs-siwarnet-gui.maloka.web.id
+  CWMP    : http://cwmp-siwarnet.maloka.web.id
+  NBI     : http://nbi-siwarnet.maloka.web.id
+  FS      : http://fs-siwarnet.maloka.web.id
+
+  Direct access:
+  UI=:4092 | CWMP=:2691 | NBI=:6600 | FS=:7082
+
+──────────────────────────────────────────
+  L2TP VPN Connection:
+  Server   : 157.10.252.115
+  Username : siwarnet
+  Password : tKol4QLRvWzS
+  Client IP: 172.16.101.12
+  ONU Subnet: 172.16.1.0/24
+
+  ACS URL (set di ONU):
+  http://172.16.101.1:2691
+
+  Konfigurasi MikroTik:
+  1. Buat L2TP Client (server: 157.10.252.115, user: siwarnet, pass: tKol4QLRvWzS)
+  2. JANGAN pakai masquerade di L2TP interface
+  3. Pastikan IP forwarding aktif di MikroTik
+
+  Script MikroTik (copy-paste ke terminal MikroTik):
+
+  # 1. Buat L2TP Client
+  /interface l2tp-client add name=Tunnel_GenieACS_Mostech connect-to=157.10.252.115 user=siwarnet password=tKol4QLRvWzS disabled=no
+
+  # 2. Firewall: Allow L2TP forward (POSISI PALING ATAS!)
+  /ip firewall filter add chain=forward in-interface=Tunnel_GenieACS_Mostech action=accept comment="Allow L2TP to LAN - By Mostech" place-before=0
+  /ip firewall filter add chain=forward out-interface=Tunnel_GenieACS_Mostech action=accept comment="Allow LAN to L2TP - By Mostech" place-before=1s
